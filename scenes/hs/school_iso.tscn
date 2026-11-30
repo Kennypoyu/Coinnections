@@ -1,0 +1,613 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" uid="uid://blt2fqpe4f48b" path="res://assets/sprites/tileset.png" id="1_nnsk1"]
+[ext_resource type="Texture2D" uid="uid://honxll6ke776" path="res://assets/sprites/objects/wall1.png" id="2_19149"]
+[ext_resource type="Texture2D" uid="uid://iooxq5p8hy6x" path="res://assets/sprites/objects/gate.png" id="3_86367"]
+[ext_resource type="Texture2D" uid="uid://ccd8uh46ed16g" path="res://assets/sprites/establishment/highschool.png" id="4_77411"]
+[ext_resource type="Texture2D" uid="uid://qgfug2iw205u" path="res://assets/sprites/establishment/school building.png" id="5_06669"]
+[ext_resource type="Texture2D" uid="uid://b1voklpdn3frg" path="res://assets/sprites/establishment/elem school.png" id="6_17720"]
+[ext_resource type="Texture2D" uid="uid://bev4a1djhf6qs" path="res://assets/sprites/objects/gazebo.png" id="7_54622"]
+[ext_resource type="Texture2D" uid="uid://7gn4q3lengne" path="res://assets/sprites/objects/slide.png" id="8_66398"]
+[ext_resource type="Texture2D" uid="uid://benb5eq6oks1y" path="res://assets/sprites/objects/swing.png" id="9_51782"]
+[ext_resource type="Texture2D" uid="uid://dhv4pkqbbs5rw" path="res://assets/sprites/objects/basket.png" id="10_06004"]
+[ext_resource type="Texture2D" uid="uid://ly2uuqi6huua" path="res://assets/sprites/objects/garden.png" id="11_91323"]
+[ext_resource type="Texture2D" uid="uid://6ud1lbloak7y" path="res://assets/sprites/objects/concrete bench.png" id="12_91049"]
+[ext_resource type="Texture2D" uid="uid://cv724gspraqp4" path="res://assets/sprites/objects/trash.png" id="13_07327"]
+[ext_resource type="Texture2D" uid="uid://ce117qmjpf0ci" path="res://assets/sprites/objects/hydrant.png" id="14_94122"]
+[ext_resource type="Texture2D" uid="uid://nbxdbmw16f6t" path="res://assets/sprites/objects/flowers.png" id="15_71164"]
+[ext_resource type="Texture2D" uid="uid://b76dyg3d72mph" path="res://assets/sprites/objects/tree.png" id="16_81268"]
+[ext_resource type="Texture2D" uid="uid://bo20yu8uqwn8t" path="res://assets/sprites/buildings2/house1.png" id="17_43371"]
+[ext_resource type="Texture2D" uid="uid://cmr2pdqtiv3c0" path="res://assets/sprites/buildings4/house5.png" id="18_25893"]
+[ext_resource type="Texture2D" uid="uid://cpg6r1mwnwcda" path="res://assets/sprites/buildings1/house3.png" id="19_93546"]
+[ext_resource type="Texture2D" uid="uid://dpk6kvyv5cy5s" path="res://assets/sprites/buildings1/store.png" id="20_87437"]
+[ext_resource type="Texture2D" uid="uid://ci81ygvi8yhhc" path="res://assets/sprites/objects/bananatree.png" id="21_84403"]
+[ext_resource type="Texture2D" uid="uid://crislu07xcff0" path="res://assets/sprites/vehicles/jeep1.png" id="22_95420"]
+[ext_resource type="Texture2D" uid="uid://b1oc2cneplyrh" path="res://assets/sprites/vehicles/tricycle1.png" id="23_06454"]
+[ext_resource type="Texture2D" uid="uid://c4o5o87pembj8" path="res://assets/sprites/vehicles/car1.png" id="24_95828"]
+[ext_resource type="Texture2D" uid="uid://dp83fkjf43pq4" path="res://assets/sprites/vehicles/familyvan.png" id="25_90501"]
+[ext_resource type="Texture2D" uid="uid://co2k5q8aml3lm" path="res://assets/sprites/vehicles/ejeep1.png" id="26_37214"]
+[ext_resource type="Texture2D" uid="uid://cw7osyaerpgkp" path="res://assets/sprites/vehicles/car3.png" id="27_85792"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nnsk1"]
+texture = ExtResource("1_nnsk1")
+texture_region_size = Vector2i(128, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_71yuc"]
+tile_shape = 1
+tile_size = Vector2i(128, 64)
+uv_clipping = true
+sources/1 = SubResource("TileSetAtlasSource_nnsk1")
+
+[node name="School" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(320, 832)
+zoom = Vector2(0.32, 0.32)
+
+[node name="Ground" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAAAAQABAAEAAAD//wEAAQAAAAIAAAAAAAEAAQAAAAIAAAD//wIAAQABAAEAAAAAAAIAAQABAAAAAAABAAIAAQAAAAAAAAD+/wMAAQABAAEAAAD//wMAAQAAAAIAAAAAAAMAAQABAAEAAAABAAMAAQABAAAAAAD+/wQAAQAAAAIAAAD//wQAAQAAAAAAAAAAAAQAAQAAAAEAAAABAAQAAQABAAAAAAACAAQAAQAAAAAAAAD9/wUAAQAAAAIAAAD+/wUAAQAAAAIAAAD//wUAAQABAAEAAAAAAAUAAQAAAAAAAAABAAUAAQABAAEAAAACAAUAAQABAAAAAAD9/wYAAQABAAAAAAD+/wYAAQAAAAAAAAD//wYAAQAAAAIAAAAAAAYAAQABAAEAAAABAAYAAQABAAEAAAACAAYAAQABAAEAAAADAAYAAQAAAAIAAAD8/wcAAQABAAAAAAD9/wcAAQAAAAAAAAD+/wcAAQAAAAAAAAD//wcAAQABAAEAAAAAAAcAAQABAAAAAAABAAcAAQAAAAIAAAACAAcAAQAAAAEAAAADAAcAAQABAAEAAAD8/wgAAQAAAAIAAAD9/wgAAQAAAAAAAAD+/wgAAQAAAAEAAAD//wgAAQABAAEAAAAAAAgAAQAAAAIAAAABAAgAAQADAAMAAAACAAgAAQAAAAEAAAADAAgAAQAAAAIAAAAEAAgAAQABAAEAAAD7/wkAAQABAAEAAAD8/wkAAQABAAAAAAD9/wkAAQAAAAEAAAD+/wkAAQABAAEAAAD//wkAAQABAAAAAAAAAAkAAQADAAMAAAABAAkAAQADAAMAAAACAAkAAQAAAAAAAAADAAkAAQAAAAIAAAAEAAkAAQAAAAAAAAD7/woAAQAAAAIAAAD8/woAAQABAAAAAAD9/woAAQABAAAAAAD+/woAAQAAAAAAAAD//woAAQABAAEAAAAAAAoAAQADAAMAAAABAAoAAQADAAMAAAACAAoAAQAEAAMAAAADAAoAAQAAAAIAAAAEAAoAAQAAAAEAAAAFAAoAAQABAAAAAAD6/wsAAQABAAAAAAD7/wsAAQAAAAIAAAD8/wsAAQAAAAIAAAD9/wsAAQAAAAIAAAD+/wsAAQAAAAIAAAD//wsAAQADAAMAAAAAAAsAAQADAAMAAAABAAsAAQAEAAMAAAACAAsAAQAEAAMAAAADAAsAAQABAAAAAAAEAAsAAQAAAAAAAAAFAAsAAQAAAAAAAAD6/wwAAQAAAAAAAAD7/wwAAQABAAIAAAD8/wwAAQAAAAEAAAD9/wwAAQABAAAAAAD+/wwAAQABAAAAAAD//wwAAQAEAAMAAAAAAAwAAQADAAMAAAABAAwAAQAEAAMAAAACAAwAAQAEAAMAAAADAAwAAQAEAAMAAAAEAAwAAQAAAAAAAAAFAAwAAQAAAAIAAAAGAAwAAQABAAEAAAD5/w0AAQABAAEAAAD6/w0AAQABAAIAAAD7/w0AAQABAAIAAAD8/w0AAQAAAAEAAAD9/w0AAQABAAAAAAD+/w0AAQABAAEAAAD//w0AAQAEAAMAAAAAAA0AAQADAAMAAAABAA0AAQADAAMAAAACAA0AAQADAAMAAAADAA0AAQAEAAMAAAAEAA0AAQAAAAAAAAAFAA0AAQAAAAAAAAAGAA0AAQAAAAEAAAD5/w4AAQAAAAEAAAD6/w4AAQABAAIAAAD7/w4AAQABAAIAAAD8/w4AAQABAAIAAAD9/w4AAQABAAEAAAD+/w4AAQAAAAEAAAD//w4AAQAAAAIAAAAAAA4AAQAEAAMAAAABAA4AAQADAAMAAAACAA4AAQAEAAMAAAADAA4AAQADAAMAAAAEAA4AAQAEAAMAAAAFAA4AAQABAAAAAAAGAA4AAQABAAAAAAAHAA4AAQABAAAAAAD4/w8AAQABAAAAAAD5/w8AAQABAAIAAAD6/w8AAQABAAIAAAD7/w8AAQABAAIAAAD8/w8AAQABAAIAAAD9/w8AAQAAAAAAAAD+/w8AAQABAAAAAAD//w8AAQAAAAIAAAAAAA8AAQADAAMAAAABAA8AAQAEAAMAAAACAA8AAQAEAAMAAAADAA8AAQADAAMAAAAEAA8AAQAAAAAAAAAFAA8AAQABAAEAAAAGAA8AAQABAAEAAAAHAA8AAQABAAEAAAD4/xAAAQAAAAAAAAD5/xAAAQABAAIAAAD6/xAAAQABAAIAAAD7/xAAAQABAAIAAAD8/xAAAQABAAIAAAD9/xAAAQABAAIAAAD+/xAAAQABAAEAAAD//xAAAQAAAAEAAAAAABAAAQAEAAMAAAABABAAAQAEAAMAAAACABAAAQADAAMAAAADABAAAQAEAAMAAAAEABAAAQABAAEAAAAFABAAAQABAAAAAAAGABAAAQABAAEAAAAHABAAAQABAAAAAAAIABAAAQABAAAAAAD3/xEAAQADAAMAAAD4/xEAAQABAAAAAAD5/xEAAQABAAIAAAD6/xEAAQABAAIAAAD7/xEAAQABAAIAAAD8/xEAAQABAAIAAAD9/xEAAQABAAIAAAD+/xEAAQABAAAAAAD//xEAAQAEAAMAAAAAABEAAQADAAMAAAABABEAAQAEAAMAAAACABEAAQAEAAMAAAADABEAAQAAAAIAAAAEABEAAQABAAAAAAAFABEAAQAAAAIAAAAGABEAAQAAAAAAAAAHABEAAQABAAAAAAAIABEAAQADAAMAAAD3/xIAAQABAAIAAAD4/xIAAQADAAMAAAD5/xIAAQAAAAAAAAD6/xIAAQABAAIAAAD7/xIAAQABAAIAAAD8/xIAAQABAAIAAAD9/xIAAQABAAIAAAD+/xIAAQABAAEAAAD//xIAAQADAAMAAAAAABIAAQAEAAMAAAABABIAAQAAAAEAAAACABIAAQADAAMAAAADABIAAQABAAEAAAAEABIAAQABAAEAAAAFABIAAQABAAEAAAAGABIAAQAAAAEAAAAHABIAAQAAAAEAAAAIABIAAQADAAMAAAAJABIAAQABAAIAAAD2/xMAAQABAAMAAAD3/xMAAQABAAIAAAD4/xMAAQAEAAMAAAD5/xMAAQABAAEAAAD6/xMAAQABAAIAAAD7/xMAAQABAAIAAAD8/xMAAQABAAIAAAD9/xMAAQAAAAEAAAD+/xMAAQADAAMAAAD//xMAAQADAAMAAAAAABMAAQAAAAEAAAABABMAAQAAAAEAAAACABMAAQAAAAEAAAADABMAAQABAAAAAAAEABMAAQAAAAEAAAAFABMAAQABAAAAAAAGABMAAQAAAAEAAAAHABMAAQADAAMAAAAIABMAAQABAAIAAAAJABMAAQACAAEAAAD2/xQAAQABAAIAAAD3/xQAAQABAAMAAAD4/xQAAQABAAIAAAD5/xQAAQADAAMAAAD6/xQAAQAAAAAAAAD7/xQAAQABAAIAAAD8/xQAAQABAAIAAAD9/xQAAQABAAEAAAD+/xQAAQAEAAMAAAD//xQAAQADAAMAAAAAABQAAQAAAAAAAAABABQAAQABAAEAAAACABQAAQAAAAAAAAADABQAAQAAAAIAAAAEABQAAQAAAAIAAAAFABQAAQABAAAAAAAGABQAAQAAAAIAAAAHABQAAQAEAAMAAAAIABQAAQABAAIAAAAJABQAAQACAAEAAAAKABQAAQABAAIAAAD1/xUAAQAEAAMAAAD2/xUAAQABAAIAAAD3/xUAAQABAAMAAAD4/xUAAQABAAIAAAD5/xUAAQADAAMAAAD6/xUAAQAAAAAAAAD7/xUAAQABAAIAAAD8/xUAAQAAAAIAAAD9/xUAAQAEAAMAAAD+/xUAAQAEAAMAAAD//xUAAQABAAEAAAAAABUAAQAAAAIAAAABABUAAQAAAAEAAAACABUAAQAAAAEAAAADABUAAQABAAEAAAAEABUAAQAAAAAAAAAFABUAAQAAAAIAAAAGABUAAQADAAMAAAAHABUAAQABAAIAAAAIABUAAQACAAEAAAAJABUAAQABAAIAAAAKABUAAQAEAAMAAAD2/xYAAQAEAAMAAAD3/xYAAQABAAIAAAD4/xYAAQABAAMAAAD5/xYAAQABAAIAAAD6/xYAAQAEAAMAAAD7/xYAAQABAAAAAAD8/xYAAQABAAEAAAD9/xYAAQAEAAMAAAD+/xYAAQAEAAMAAAD//xYAAQAAAAAAAAAAABYAAQABAAEAAAABABYAAQAAAAEAAAACABYAAQABAAAAAAADABYAAQAAAAEAAAAEABYAAQAAAAAAAAAFABYAAQAAAAIAAAAGABYAAQADAAMAAAAHABYAAQABAAIAAAAIABYAAQACAAEAAAAJABYAAQABAAIAAAAKABYAAQADAAMAAAALABYAAQABAAAAAAD2/xcAAQAEAAMAAAD3/xcAAQABAAIAAAD4/xcAAQABAAMAAAD5/xcAAQABAAIAAAD6/xcAAQAEAAMAAAD7/xcAAQAAAAEAAAD8/xcAAQAEAAMAAAD9/xcAAQAEAAMAAAD+/xcAAQABAAEAAAD//xcAAQABAAEAAAAAABcAAQABAAAAAAABABcAAQABAAAAAAACABcAAQAAAAAAAAADABcAAQABAAEAAAAEABcAAQAAAAIAAAAFABcAAQAEAAMAAAAGABcAAQABAAIAAAAHABcAAQACAAEAAAAIABcAAQABAAIAAAAJABcAAQAEAAMAAAAKABcAAQAAAAAAAAALABcAAQAAAAIAAAD3/xgAAQADAAMAAAD4/xgAAQABAAIAAAD5/xgAAQABAAMAAAD6/xgAAQABAAIAAAD7/xgAAQAEAAMAAAD8/xgAAQADAAMAAAD9/xgAAQAEAAMAAAD+/xgAAQAAAAAAAAD//xgAAQABAAEAAAAAABgAAQAAAAIAAAABABgAAQABAAAAAAACABgAAQAAAAAAAAADABgAAQAAAAAAAAAEABgAAQABAAAAAAAFABgAAQAEAAMAAAAGABgAAQABAAIAAAAHABgAAQACAAEAAAAIABgAAQABAAIAAAAJABgAAQAEAAMAAAAKABgAAQAAAAEAAAALABgAAQABAAAAAAAMABgAAQABAAAAAAD3/xkAAQADAAMAAAD4/xkAAQABAAIAAAD5/xkAAQABAAMAAAD6/xkAAQABAAIAAAD7/xkAAQAEAAMAAAD8/xkAAQADAAMAAAD9/xkAAQABAAEAAAD+/xkAAQAAAAIAAAD//xkAAQABAAAAAAAAABkAAQABAAEAAAABABkAAQAAAAEAAAACABkAAQAAAAIAAAADABkAAQABAAEAAAAEABkAAQADAAMAAAAFABkAAQABAAIAAAAGABkAAQACAAEAAAAHABkAAQABAAIAAAAIABkAAQAEAAMAAAAJABkAAQAAAAEAAAAKABkAAQAAAAIAAAALABkAAQABAAAAAAAMABkAAQAAAAIAAAD4/xoAAQADAAMAAAD5/xoAAQABAAIAAAD6/xoAAQABAAMAAAD7/xoAAQABAAIAAAD8/xoAAQAEAAMAAAD9/xoAAQAAAAIAAAD+/xoAAQAAAAAAAAD//xoAAQAAAAIAAAAAABoAAQAAAAEAAAABABoAAQAAAAIAAAACABoAAQAAAAEAAAADABoAAQABAAAAAAAEABoAAQAEAAMAAAAFABoAAQABAAIAAAAGABoAAQACAAEAAAAHABoAAQABAAIAAAAIABoAAQAEAAMAAAAJABoAAQAAAAEAAAAKABoAAQABAAAAAAALABoAAQABAAAAAAAMABoAAQABAAAAAAANABoAAQAAAAAAAAD4/xsAAQADAAMAAAD5/xsAAQABAAIAAAD6/xsAAQABAAMAAAD7/xsAAQABAAIAAAD8/xsAAQADAAMAAAD9/xsAAQAAAAIAAAD+/xsAAQABAAAAAAD//xsAAQAAAAAAAAAAABsAAQAAAAAAAAABABsAAQAAAAAAAAACABsAAQAAAAAAAAADABsAAQAEAAMAAAAEABsAAQABAAIAAAAFABsAAQACAAEAAAAGABsAAQABAAIAAAAHABsAAQADAAMAAAAIABsAAQABAAAAAAAJABsAAQAAAAIAAAAKABsAAQAAAAAAAAALABsAAQAAAAAAAAAMABsAAQABAAAAAAANABsAAQAAAAEAAAD5/xwAAQADAAMAAAD6/xwAAQABAAIAAAD7/xwAAQABAAMAAAD8/xwAAQABAAIAAAD9/xwAAQAEAAMAAAD+/xwAAQAAAAEAAAD//xwAAQAAAAAAAAAAABwAAQAAAAEAAAABABwAAQABAAAAAAACABwAAQABAAEAAAADABwAAQAEAAMAAAAEABwAAQABAAIAAAAFABwAAQACAAEAAAAGABwAAQABAAIAAAAHABwAAQAEAAMAAAAIABwAAQAAAAIAAAAJABwAAQABAAAAAAAKABwAAQAAAAEAAAALABwAAQABAAEAAAAMABwAAQABAAEAAAANABwAAQABAAEAAAAOABwAAQABAAAAAAD5/x0AAQAEAAMAAAD6/x0AAQABAAIAAAD7/x0AAQABAAMAAAD8/x0AAQABAAIAAAD9/x0AAQADAAMAAAD+/x0AAQAAAAEAAAD//x0AAQAAAAIAAAAAAB0AAQABAAAAAAABAB0AAQABAAEAAAACAB0AAQAEAAMAAAADAB0AAQABAAIAAAAEAB0AAQACAAEAAAAFAB0AAQABAAIAAAAGAB0AAQADAAMAAAAHAB0AAQABAAEAAAAIAB0AAQAAAAIAAAAJAB0AAQABAAEAAAAKAB0AAQAAAAAAAAALAB0AAQAAAAAAAAAMAB0AAQABAAAAAAANAB0AAQAAAAEAAAAOAB0AAQABAAAAAAD6/x4AAQAEAAMAAAD7/x4AAQABAAIAAAD8/x4AAQABAAMAAAD9/x4AAQABAAIAAAD+/x4AAQADAAMAAAD//x4AAQAAAAEAAAAAAB4AAQABAAEAAAABAB4AAQABAAAAAAACAB4AAQAEAAMAAAADAB4AAQABAAIAAAAEAB4AAQACAAEAAAAFAB4AAQABAAIAAAAGAB4AAQADAAMAAAAHAB4AAQAAAAAAAAAIAB4AAQABAAAAAAAJAB4AAQAAAAAAAAAKAB4AAQAAAAAAAAALAB4AAQAAAAAAAAAMAB4AAQAAAAIAAAANAB4AAQAAAAIAAAAOAB4AAQABAAEAAAD6/x8AAQADAAMAAAD7/x8AAQABAAIAAAD8/x8AAQABAAMAAAD9/x8AAQABAAIAAAD+/x8AAQAEAAMAAAD//x8AAQAAAAEAAAAAAB8AAQABAAEAAAABAB8AAQADAAMAAAACAB8AAQABAAIAAAADAB8AAQACAAEAAAAEAB8AAQABAAIAAAAFAB8AAQADAAMAAAAGAB8AAQABAAEAAAAHAB8AAQAAAAIAAAAIAB8AAQABAAEAAAAJAB8AAQAAAAAAAAAKAB8AAQAAAAEAAAALAB8AAQABAAAAAAAMAB8AAQAAAAEAAAANAB8AAQAAAAIAAAD7/yAAAQAEAAMAAAD8/yAAAQABAAIAAAD9/yAAAQABAAMAAAD+/yAAAQABAAIAAAD//yAAAQADAAMAAAAAACAAAQABAAEAAAABACAAAQAEAAMAAAACACAAAQABAAIAAAADACAAAQACAAEAAAAEACAAAQABAAIAAAAFACAAAQADAAMAAAAGACAAAQAAAAIAAAAHACAAAQAAAAIAAAAIACAAAQABAAEAAAAJACAAAQAAAAIAAAAKACAAAQABAAEAAAALACAAAQAAAAAAAAAMACAAAQABAAEAAAANACAAAQABAAAAAAD7/yEAAQAEAAMAAAD8/yEAAQABAAIAAAD9/yEAAQABAAMAAAD+/yEAAQABAAIAAAD//yEAAQAEAAMAAAAAACEAAQADAAMAAAABACEAAQABAAIAAAACACEAAQACAAEAAAADACEAAQABAAIAAAAEACEAAQADAAMAAAAFACEAAQAAAAAAAAAGACEAAQAAAAIAAAAHACEAAQAAAAIAAAAIACEAAQAAAAIAAAAJACEAAQABAAEAAAAKACEAAQAAAAIAAAALACEAAQABAAAAAAAMACEAAQAAAAIAAAD8/yIAAQADAAMAAAD9/yIAAQABAAIAAAD+/yIAAQABAAMAAAD//yIAAQABAAIAAAAAACIAAQADAAMAAAABACIAAQABAAIAAAACACIAAQACAAEAAAADACIAAQABAAIAAAAEACIAAQADAAMAAAAFACIAAQAAAAIAAAAGACIAAQABAAAAAAAHACIAAQABAAAAAAAIACIAAQAAAAIAAAAJACIAAQABAAEAAAAKACIAAQAAAAAAAAALACIAAQABAAEAAAAMACIAAQAAAAAAAAD8/yMAAQAEAAMAAAD9/yMAAQABAAIAAAD+/yMAAQABAAMAAAD//yMAAQABAAIAAAAAACMAAQADAAMAAAABACMAAQACAAEAAAACACMAAQABAAIAAAADACMAAQADAAMAAAAEACMAAQAAAAIAAAAFACMAAQABAAAAAAAGACMAAQABAAAAAAAHACMAAQAAAAIAAAAIACMAAQAAAAIAAAAJACMAAQAAAAEAAAAKACMAAQABAAAAAAALACMAAQABAAEAAAD9/yQAAQADAAMAAAD+/yQAAQABAAIAAAD//yQAAQABAAMAAAAAACQAAQABAAIAAAABACQAAQAEAAMAAAACACQAAQABAAIAAAADACQAAQAEAAMAAAAEACQAAQAAAAEAAAAFACQAAQAAAAEAAAAGACQAAQABAAEAAAAHACQAAQABAAEAAAAIACQAAQAAAAEAAAAJACQAAQAAAAAAAAAKACQAAQABAAAAAAALACQAAQAAAAIAAAD9/yUAAQADAAMAAAD+/yUAAQABAAIAAAD//yUAAQABAAIAAAAAACUAAQABAAIAAAABACUAAQADAAMAAAACACUAAQAEAAMAAAADACUAAQABAAAAAAAEACUAAQABAAAAAAAFACUAAQAAAAAAAAAGACUAAQABAAAAAAAHACUAAQABAAEAAAAIACUAAQABAAEAAAAJACUAAQAAAAAAAAAKACUAAQABAAEAAAD+/yYAAQAEAAMAAAD//yYAAQABAAIAAAAAACYAAQABAAIAAAABACYAAQABAAIAAAACACYAAQAEAAMAAAADACYAAQAAAAIAAAAEACYAAQAAAAEAAAAFACYAAQAAAAAAAAAGACYAAQABAAAAAAAHACYAAQABAAAAAAAIACYAAQAAAAIAAAAJACYAAQAAAAEAAAAKACYAAQABAAAAAAD+/ycAAQAEAAMAAAD//ycAAQABAAIAAAAAACcAAQABAAIAAAABACcAAQABAAIAAAACACcAAQAEAAMAAAADACcAAQAAAAIAAAAEACcAAQABAAAAAAAFACcAAQABAAAAAAAGACcAAQAAAAIAAAAHACcAAQAAAAIAAAAIACcAAQAAAAEAAAAJACcAAQAAAAAAAAD//ygAAQAEAAMAAAAAACgAAQABAAIAAAABACgAAQABAAMAAAACACgAAQABAAIAAAADACgAAQAEAAMAAAAEACgAAQAAAAIAAAAFACgAAQAAAAAAAAAGACgAAQAAAAEAAAAHACgAAQABAAAAAAAIACgAAQABAAEAAAAJACgAAQABAAEAAAD//ykAAQADAAMAAAAAACkAAQABAAIAAAABACkAAQABAAMAAAACACkAAQABAAIAAAADACkAAQAEAAMAAAAEACkAAQABAAAAAAAFACkAAQAAAAAAAAAGACkAAQAAAAIAAAAHACkAAQAAAAAAAAAIACkAAQAAAAIAAAAAACoAAQADAAMAAAABACoAAQABAAIAAAACACoAAQABAAMAAAADACoAAQABAAIAAAAEACoAAQAEAAMAAAAFACoAAQAAAAAAAAAGACoAAQAAAAIAAAAHACoAAQAAAAAAAAAIACoAAQAAAAAAAAAAACsAAQADAAMAAAABACsAAQABAAIAAAACACsAAQABAAMAAAADACsAAQABAAIAAAAEACsAAQAEAAMAAAAFACsAAQAAAAEAAAAGACsAAQAAAAEAAAAHACsAAQAAAAAAAAABACwAAQAEAAMAAAACACwAAQABAAIAAAADACwAAQABAAMAAAAEACwAAQABAAIAAAAFACwAAQAEAAMAAAAGACwAAQAAAAIAAAAHACwAAQAAAAIAAAABAC0AAQADAAMAAAACAC0AAQABAAIAAAADAC0AAQABAAMAAAAEAC0AAQABAAIAAAAFAC0AAQAEAAMAAAAGAC0AAQAAAAAAAAACAC4AAQADAAMAAAADAC4AAQABAAIAAAAEAC4AAQABAAMAAAAFAC4AAQABAAIAAAAGAC4AAQAEAAMAAAACAC8AAQADAAMAAAADAC8AAQABAAIAAAAEAC8AAQABAAMAAAAFAC8AAQABAAIAAAADADAAAQADAAMAAAAEADAAAQABAAIAAAAFADAAAQABAAMAAAADADEAAQAEAAMAAAAEADEAAQABAAIAAAAEADIAAQAEAAMAAAA=")
+tile_set = SubResource("TileSet_71yuc")
+
+[node name="Objects" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="FrontWall1" type="Node2D" parent="Objects"]
+position = Vector2(-960, 576)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall1"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontWall2" type="Node2D" parent="Objects"]
+position = Vector2(-832, 640)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall2"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontWall3" type="Node2D" parent="Objects"]
+position = Vector2(-704, 704)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall3"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontWall4" type="Node2D" parent="Objects"]
+position = Vector2(-576, 768)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall4"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontGate" type="Node2D" parent="Objects"]
+position = Vector2(-448, 832)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontGate"]
+position = Vector2(-0.129, -56.402)
+scale = Vector2(-0.515, 0.515)
+texture = ExtResource("3_86367")
+
+[node name="FrontWall5" type="Node2D" parent="Objects"]
+position = Vector2(-320, 896)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall5"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontWall6" type="Node2D" parent="Objects"]
+position = Vector2(-192, 960)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall6"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontWall7" type="Node2D" parent="Objects"]
+position = Vector2(-64, 1024)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWall7"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall1" type="Node2D" parent="Objects"]
+position = Vector2(1088, 576)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall1"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall2" type="Node2D" parent="Objects"]
+position = Vector2(960, 640)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall2"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall3" type="Node2D" parent="Objects"]
+position = Vector2(832, 704)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall3"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall4" type="Node2D" parent="Objects"]
+position = Vector2(704, 768)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall4"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall5" type="Node2D" parent="Objects"]
+position = Vector2(576, 832)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall5"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall6" type="Node2D" parent="Objects"]
+position = Vector2(448, 896)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall6"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall7" type="Node2D" parent="Objects"]
+position = Vector2(320, 960)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall7"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWall8" type="Node2D" parent="Objects"]
+position = Vector2(192, 1024)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWall8"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="FrontWallCorner" type="Node2D" parent="Objects"]
+position = Vector2(64, 1088)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FrontWallCorner"]
+position = Vector2(-10.685, -37.673)
+scale = Vector2(-0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="SideWallCorner" type="Node2D" parent="Objects"]
+position = Vector2(64, 1088)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/SideWallCorner"]
+position = Vector2(10.685, -37.673)
+scale = Vector2(0.441, 0.441)
+texture = ExtResource("2_19149")
+
+[node name="HighSchool" type="Node2D" parent="Objects"]
+position = Vector2(640, 474.88)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/HighSchool"]
+position = Vector2(-128, -183.231)
+scale = Vector2(1.047, 1.047)
+texture = ExtResource("4_77411")
+
+[node name="ModernBuilding" type="Node2D" parent="Objects"]
+position = Vector2(-128, 346.88)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/ModernBuilding"]
+position = Vector2(0.394, -150.209)
+scale = Vector2(0.789, 0.789)
+texture = ExtResource("5_06669")
+
+[node name="ElemSchool" type="Node2D" parent="Objects"]
+position = Vector2(640, 730.88)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/ElemSchool"]
+position = Vector2(-63.211, -144.296)
+scale = Vector2(0.789, 0.789)
+texture = ExtResource("6_17720")
+
+[node name="Gazebo" type="Node2D" parent="Objects"]
+position = Vector2(832, 563.2)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Gazebo"]
+position = Vector2(0, -129.633)
+scale = Vector2(0.653, 0.653)
+texture = ExtResource("7_54622")
+
+[node name="Slide" type="Node2D" parent="Objects"]
+position = Vector2(217.6, 832)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Slide"]
+position = Vector2(0.174, -74.653)
+scale = Vector2(0.347, 0.347)
+texture = ExtResource("8_66398")
+
+[node name="Swing" type="Node2D" parent="Objects"]
+position = Vector2(-51.2, 889.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Swing"]
+position = Vector2(0.345, -59.828)
+scale = Vector2(0.345, 0.345)
+texture = ExtResource("9_51782")
+
+[node name="BasketballHoop" type="Node2D" parent="Objects"]
+position = Vector2(-704, 505.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/BasketballHoop"]
+position = Vector2(0.201, -82.299)
+scale = Vector2(0.402, 0.402)
+texture = ExtResource("10_06004")
+
+[node name="PlanterL" type="Node2D" parent="Objects"]
+position = Vector2(-230.4, 620.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/PlanterL"]
+position = Vector2(38.909, -67.455)
+scale = Vector2(0.509, 0.509)
+texture = ExtResource("11_91323")
+
+[node name="PlanterR" type="Node2D" parent="Objects"]
+position = Vector2(25.6, 748.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/PlanterR"]
+position = Vector2(38.909, -67.455)
+scale = Vector2(0.509, 0.509)
+texture = ExtResource("11_91323")
+
+[node name="PlanterPlazaL" type="Node2D" parent="Objects"]
+position = Vector2(102.4, 352)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/PlanterPlazaL"]
+position = Vector2(38.909, -67.455)
+scale = Vector2(0.509, 0.509)
+texture = ExtResource("11_91323")
+
+[node name="PlanterPlazaR" type="Node2D" parent="Objects"]
+position = Vector2(486.4, 544)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/PlanterPlazaR"]
+position = Vector2(38.909, -67.455)
+scale = Vector2(0.509, 0.509)
+texture = ExtResource("11_91323")
+
+[node name="BenchA" type="Node2D" parent="Objects"]
+position = Vector2(-3.2, 481.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/BenchA"]
+position = Vector2(0.081, -22.919)
+scale = Vector2(0.163, 0.163)
+texture = ExtResource("12_91049")
+
+[node name="BenchB" type="Node2D" parent="Objects"]
+position = Vector2(252.8, 609.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/BenchB"]
+position = Vector2(0.081, -22.919)
+scale = Vector2(0.163, 0.163)
+texture = ExtResource("12_91049")
+
+[node name="BenchC" type="Node2D" parent="Objects"]
+position = Vector2(256, 864)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/BenchC"]
+position = Vector2(0.081, -22.919)
+scale = Vector2(0.163, 0.163)
+texture = ExtResource("12_91049")
+
+[node name="Trash1" type="Node2D" parent="Objects"]
+position = Vector2(-537.6, 768)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Trash1"]
+position = Vector2(0.155, -22.922)
+scale = Vector2(0.155, 0.155)
+texture = ExtResource("13_07327")
+
+[node name="Trash2" type="Node2D" parent="Objects"]
+position = Vector2(-147.2, 387.2)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Trash2"]
+position = Vector2(0.155, -22.922)
+scale = Vector2(0.155, 0.155)
+texture = ExtResource("13_07327")
+
+[node name="Hydrant" type="Node2D" parent="Objects"]
+position = Vector2(57.6, 1136)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Hydrant"]
+position = Vector2(0.083, -19.917)
+scale = Vector2(0.165, 0.165)
+texture = ExtResource("14_94122")
+
+[node name="Flowers1" type="Node2D" parent="Objects"]
+position = Vector2(-249.6, 432)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Flowers1"]
+position = Vector2(0.081, -20.919)
+scale = Vector2(0.163, 0.163)
+texture = ExtResource("15_71164")
+
+[node name="Flowers2" type="Node2D" parent="Objects"]
+position = Vector2(262.4, 694.4)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Flowers2"]
+position = Vector2(0.081, -20.919)
+scale = Vector2(0.163, 0.163)
+texture = ExtResource("15_71164")
+
+[node name="Flowers3" type="Node2D" parent="Objects"]
+position = Vector2(-19.2, 553.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Flowers3"]
+position = Vector2(0.07, -17.93)
+scale = Vector2(0.14, 0.14)
+texture = ExtResource("15_71164")
+
+[node name="Flowers4" type="Node2D" parent="Objects"]
+position = Vector2(121.6, 624)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Flowers4"]
+position = Vector2(0.07, -17.93)
+scale = Vector2(0.14, 0.14)
+texture = ExtResource("15_71164")
+
+[node name="Tree1" type="Node2D" parent="Objects"]
+position = Vector2(51.2, 70.4)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree1"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree2" type="Node2D" parent="Objects"]
+position = Vector2(256, 172.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree2"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree3" type="Node2D" parent="Objects"]
+position = Vector2(-198.4, 419.2)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree3"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree4" type="Node2D" parent="Objects"]
+position = Vector2(-454.4, 355.2)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree4"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree5" type="Node2D" parent="Objects"]
+position = Vector2(-492.8, 739.2)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree5"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree6" type="Node2D" parent="Objects"]
+position = Vector2(-262.4, 854.4)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree6"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree7" type="Node2D" parent="Objects"]
+position = Vector2(1024, 537.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree7"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree8" type="Node2D" parent="Objects"]
+position = Vector2(492.8, 828.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree8"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree9" type="Node2D" parent="Objects"]
+position = Vector2(64, 1011.2)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree9"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree10" type="Node2D" parent="Objects"]
+position = Vector2(-902.4, 540.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree10"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree11" type="Node2D" parent="Objects"]
+position = Vector2(-678.4, 652.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree11"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="Tree12" type="Node2D" parent="Objects"]
+position = Vector2(-140.8, 921.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tree12"]
+position = Vector2(0.229, -95.229)
+scale = Vector2(0.458, 0.458)
+texture = ExtResource("16_81268")
+
+[node name="House1" type="Node2D" parent="Objects"]
+position = Vector2(627.2, 1326.08)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/House1"]
+position = Vector2(0.7, -140.35)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("17_43371")
+
+[node name="House2" type="Node2D" parent="Objects"]
+position = Vector2(921.6, 1460.48)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/House2"]
+position = Vector2(0, -187.548)
+scale = Vector2(1.113, 1.113)
+texture = ExtResource("18_25893")
+
+[node name="House3" type="Node2D" parent="Objects"]
+position = Vector2(1024, 1127.68)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/House3"]
+position = Vector2(0, -152.82)
+scale = Vector2(0.91, 0.91)
+texture = ExtResource("19_93546")
+
+[node name="Store" type="Node2D" parent="Objects"]
+position = Vector2(1280, 1255.68)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Store"]
+position = Vector2(0.492, -146.215)
+scale = Vector2(0.985, 0.985)
+texture = ExtResource("20_87437")
+
+[node name="HouseTree1" type="Node2D" parent="Objects"]
+position = Vector2(659.2, 1366.4)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/HouseTree1"]
+position = Vector2(0.205, -85.205)
+scale = Vector2(0.41, 0.41)
+texture = ExtResource("16_81268")
+
+[node name="HouseTree2" type="Node2D" parent="Objects"]
+position = Vector2(1228.8, 864)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/HouseTree2"]
+position = Vector2(0.205, -85.205)
+scale = Vector2(0.41, 0.41)
+texture = ExtResource("16_81268")
+
+[node name="HouseTree3" type="Node2D" parent="Objects"]
+position = Vector2(1600, 1036.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/HouseTree3"]
+position = Vector2(0.205, -85.205)
+scale = Vector2(0.41, 0.41)
+texture = ExtResource("16_81268")
+
+[node name="HouseTree4" type="Node2D" parent="Objects"]
+position = Vector2(972.8, 1184)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/HouseTree4"]
+position = Vector2(0.205, -85.205)
+scale = Vector2(0.41, 0.41)
+texture = ExtResource("16_81268")
+
+[node name="HouseTree5" type="Node2D" parent="Objects"]
+position = Vector2(902.4, 1456)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/HouseTree5"]
+position = Vector2(0.205, -85.205)
+scale = Vector2(0.41, 0.41)
+texture = ExtResource("16_81268")
+
+[node name="Banana1" type="Node2D" parent="Objects"]
+position = Vector2(1177.6, 1260.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Banana1"]
+position = Vector2(0, -84.794)
+scale = Vector2(0.412, 0.412)
+texture = ExtResource("21_84403")
+
+[node name="Jeep" type="Node2D" parent="Objects"]
+position = Vector2(-832, 764.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Jeep"]
+position = Vector2(-64.358, -110.123)
+scale = Vector2(-0.715, 0.715)
+texture = ExtResource("22_95420")
+
+[node name="Tricycle" type="Node2D" parent="Objects"]
+position = Vector2(-288, 1036.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Tricycle"]
+position = Vector2(-16.53, -81.589)
+scale = Vector2(-0.53, 0.53)
+texture = ExtResource("23_06454")
+
+[node name="Car" type="Node2D" parent="Objects"]
+position = Vector2(128, 1372.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Car"]
+position = Vector2(-32.278, -72.07)
+scale = Vector2(-0.557, 0.557)
+texture = ExtResource("24_95828")
+
+[node name="FamilyVan" type="Node2D" parent="Objects"]
+position = Vector2(-736, 940.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/FamilyVan"]
+position = Vector2(-48.316, -89.537)
+scale = Vector2(-0.633, 0.633)
+texture = ExtResource("25_90501")
+
+[node name="Minibus" type="Node2D" parent="Objects"]
+position = Vector2(1088, 828.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Minibus"]
+position = Vector2(64, -119.79)
+scale = Vector2(0.746, 0.746)
+texture = ExtResource("26_37214")
+
+[node name="Car2" type="Node2D" parent="Objects"]
+position = Vector2(576, 956.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects/Car2"]
+position = Vector2(32.262, -74.492)
+scale = Vector2(0.525, 0.525)
+texture = ExtResource("27_85792")

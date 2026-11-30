@@ -1,0 +1,1 @@
+This character has still artwork, not generated motion. The native idle resource displays that artwork as one stationary frame. Original images and completed poses are included unchanged. Transparent padding makes the runtime frame square without resizing or cropping the artwork.

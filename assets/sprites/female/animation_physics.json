@@ -1,0 +1,15 @@
+{
+  "frameSize": 512,
+  "animationPhysics": {
+    "idle": {
+      "collisionBodyMode": "auto",
+      "collisionBody": {
+        "cx": 0.5,
+        "cy": 0.59765625,
+        "hh": 0.39453125,
+        "hw": 0.193359375,
+        "kind": "rect"
+      }
+    }
+  }
+}

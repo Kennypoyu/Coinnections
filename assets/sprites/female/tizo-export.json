@@ -1,0 +1,115 @@
+{
+  "schema": "tizo8-export",
+  "schemaVersion": "1.2",
+  "exportedAt": "2026-11-26T07:34:59.770Z",
+  "source": {
+    "app": "spriteship",
+    "appUrl": "https://spriteship.com"
+  },
+  "engine": "godot",
+  "surface": "sprite",
+  "title": "Create ONE female Filipino senior high school student character sprite for Coinections, a 2D isometric neighborhood life simulation game.\n\nCHARACTER APPEARANCE:\n- Cute medium-sized chibi proportions.\n- White short-sleeved school polo.\n- Green necktie.\n- Green school skirt.\n- Black school shoes.\n- Neat black hairstyle.\n- Friendly, youthful appearance.\n- Filipino student-inspired character design.\n\nART STYLE:\nMatch the supplied Coinections gameplay screenshot exactly: detailed Kairosoft-inspired isometric pixel art, clean dark pixel outlines, carefully clustered pixels, subtle shading, warm colors, and consistent pixel density.\n\nTECHNICAL REQUIREMENTS:\n- Target frame size: 32×48 pixels.\n- Transparent PNG background.\n- Full body visible.\n- Consistent proportions with the male student sprite.\n- Front-facing three-quarter isometric view.\n- No background, scenery, shadows, or additional characters.\n- No text or watermark.\n- No smooth vector art or 3D rendering.\n\nCreate one individual character sprite, not a character sheet. Preserve the uniform colors exactly.",
+  "entityId": "Create_ONE_female_Filipino_sen_1794923393080_6syf",
+  "engineVersion": "4.4",
+  "files": [
+    {
+      "path": "character_Create_O/character_display.png",
+      "role": "image",
+      "description": "Character image asset."
+    },
+    {
+      "path": "character_Create_O/character.png",
+      "role": "image",
+      "description": "Character image asset."
+    },
+    {
+      "path": "character_Create_O/character.tres",
+      "role": "engine-resource",
+      "description": "Engine-native sprite resource."
+    },
+    {
+      "path": "character_Create_O/poses/default_128.png",
+      "role": "pose",
+      "description": "Character pose image."
+    },
+    {
+      "path": "character_Create_O/poses/default_256.png",
+      "role": "pose",
+      "description": "Character pose image."
+    },
+    {
+      "path": "character_Create_O/poses/default_512.png",
+      "role": "pose",
+      "description": "Character pose image."
+    },
+    {
+      "path": "character_Create_O/poses/default_64.png",
+      "role": "pose",
+      "description": "Character pose image."
+    },
+    {
+      "path": "character_Create_O/poses/default.png",
+      "role": "pose",
+      "description": "Character pose image."
+    },
+    {
+      "path": "character_Create_O/spritesheet.png",
+      "role": "spritesheet",
+      "description": "Spritesheet image shipped by this Phaser export."
+    },
+    {
+      "path": "character_Create_O/STATIC-CHARACTER.md",
+      "role": "image",
+      "description": "Character image asset."
+    },
+    {
+      "path": "character_Create_O/LICENSE.txt",
+      "role": "license",
+      "description": "SpriteShip asset permissions and third-party rights limitations; read before redistribution."
+    },
+    {
+      "path": "character_Create_O/tizo-export.json",
+      "role": "manifest",
+      "description": "Self-describing manifest — file inventory + engine payload + schema version."
+    },
+    {
+      "path": "character_Create_O/schema.json",
+      "role": "schema",
+      "description": "JSON Schema for tizo-export.json. Readable by AI coding assistants."
+    },
+    {
+      "path": "character_Create_O/README.md",
+      "role": "readme",
+      "description": "Quick-start + loader snippet for godot."
+    },
+    {
+      "path": "character_Create_O/preview.html",
+      "role": "preview",
+      "description": "Standalone browser preview — double-click to view without installing the engine."
+    },
+    {
+      "path": "character_Create_O/SKILL.md",
+      "role": "skill",
+      "description": "Agent skill — integration procedure + pitfalls for AI coding assistants."
+    }
+  ],
+  "payload": {
+    "schema": "tizo8-godot-character",
+    "version": 1,
+    "characterId": "Create_ONE_female_Filipino_sen_1794923393080_6syf",
+    "characterName": "Create ONE female Filipino senior high school student character sprite for Coinections, a 2D isometric neighborhood life simulation game.\n\nCHARACTER APPEARANCE:\n- Cute medium-sized chibi proportions.\n- White short-sleeved school polo.\n- Green necktie.\n- Green school skirt.\n- Black school shoes.\n- Neat black hairstyle.\n- Friendly, youthful appearance.\n- Filipino student-inspired character design.\n\nART STYLE:\nMatch the supplied Coinections gameplay screenshot exactly: detailed Kairosoft-inspired isometric pixel art, clean dark pixel outlines, carefully clustered pixels, subtle shading, warm colors, and consistent pixel density.\n\nTECHNICAL REQUIREMENTS:\n- Target frame size: 32×48 pixels.\n- Transparent PNG background.\n- Full body visible.\n- Consistent proportions with the male student sprite.\n- Front-facing three-quarter isometric view.\n- No background, scenery, shadows, or additional characters.\n- No text or watermark.\n- No smooth vector art or 3D rendering.\n\nCreate one individual character sprite, not a character sheet. Preserve the uniform colors exactly.",
+    "gameType": "topdown",
+    "frameSize": 1423,
+    "groups": [
+      {
+        "key": "default",
+        "spritesheetFile": "character_Create_O/spritesheet.png",
+        "tresFile": "character_Create_O/character.tres",
+        "animations": [
+          "idle"
+        ]
+      }
+    ],
+    "animationPhysics": {}
+  }
+}

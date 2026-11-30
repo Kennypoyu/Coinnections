@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Create ONE female Filipino senior high school student character sprite for Coinections, a 2D isometric neighborhood life simulation game.
+
+CHARACTER APPEARANCE:
+- Cute medium-sized chibi proportions.
+- White short-sleeved school polo.
+- Green necktie.
+- Green school skirt.
+- Black school shoes.
+- Neat black hairstyle.
+- Friendly, youthful appearance.
+- Filipino student-inspired character design.
+
+ART STYLE:
+Match the supplied Coinections gameplay screenshot exactly: detailed Kairosoft-inspired isometric pixel art, clean dark pixel outlines, carefully clustered pixels, subtle shading, warm colors, and consistent pixel density.
+
+TECHNICAL REQUIREMENTS:
+- Target frame size: 32×48 pixels.
+- Transparent PNG background.
+- Full body visible.
+- Consistent proportions with the male student sprite.
+- Front-facing three-quarter isometric view.
+- No background, scenery, shadows, or additional characters.
+- No text or watermark.
+- No smooth vector art or 3D rendering.
+
+Create one individual character sprite, not a character sheet. Preserve the uniform colors exactly. — Preview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root { color-scheme: dark; }
+    html, body { margin: 0; padding: 0; background: #1f2329; color: #e7eaf0; font: 14px/1.4 system-ui, -apple-system, Segoe UI, sans-serif; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px; }
+    h1 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+    .sub { color: #8a93a3; font-size: 12px; margin-bottom: 24px; }
+    .controls { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+    select, button, input[type=range] { background: #2a2f37; color: #e7eaf0; border: 1px solid #3a4150; border-radius: 6px; padding: 6px 10px; font: inherit; }
+    button { cursor: pointer; }
+    button.primary { background: #4f8cff; border-color: #4f8cff; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    .stage { background: repeating-conic-gradient(#252a32 0% 25%, #1f2329 0% 50%) 50% / 24px 24px; border-radius: 8px; padding: 32px; display: flex; align-items: center; justify-content: center; min-height: 320px; }
+    canvas { image-rendering: pixelated; image-rendering: crisp-edges; max-width: 100%; max-height: 70vh; object-fit: contain; }
+    .meta { color: #8a93a3; font-size: 12px; margin-top: 12px; }
+    .err { background: #3a1f24; color: #ffb4b4; padding: 12px 16px; border-radius: 6px; margin-top: 16px; }
+    label { color: #8a93a3; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Create ONE female Filipino senior high school student character sprite for Coinections, a 2D isometric neighborhood life simulation game.
+
+CHARACTER APPEARANCE:
+- Cute medium-sized chibi proportions.
+- White short-sleeved school polo.
+- Green necktie.
+- Green school skirt.
+- Black school shoes.
+- Neat black hairstyle.
+- Friendly, youthful appearance.
+- Filipino student-inspired character design.
+
+ART STYLE:
+Match the supplied Coinections gameplay screenshot exactly: detailed Kairosoft-inspired isometric pixel art, clean dark pixel outlines, carefully clustered pixels, subtle shading, warm colors, and consistent pixel density.
+
+TECHNICAL REQUIREMENTS:
+- Target frame size: 32×48 pixels.
+- Transparent PNG background.
+- Full body visible.
+- Consistent proportions with the male student sprite.
+- Front-facing three-quarter isometric view.
+- No background, scenery, shadows, or additional characters.
+- No text or watermark.
+- No smooth vector art or 3D rendering.
+
+Create one individual character sprite, not a character sheet. Preserve the uniform colors exactly.</h1>
+    <div class="sub">SpriteShip preview · drop this folder into your engine — see <code>README.md</code></div>
+    <div class="controls" id="controls">
+      <label id="groupLabel" style="display:none;">Group
+        <select id="group"></select>
+      </label>
+      <label>Animation
+        <select id="anim"></select>
+      </label>
+      <label>FPS
+        <input id="fps" type="range" min="1" max="30" value="8" />
+        <span id="fpsVal">8</span>
+      </label>
+      <label>Scale
+        <input id="scale" type="range" min="0.5" max="6" step="0.5" value="1" />
+        <span id="scaleVal">1×</span>
+      </label>
+      <button id="loop" class="primary">Loop: on</button>
+      <button id="play">▶ Play</button>
+    </div>
+    <div class="stage"><canvas id="cv" width="256" height="256"></canvas></div>
+    <div class="meta" id="meta"></div>
+    <div class="err" id="err" hidden></div>
+  </div>
+
+  <script>
+  (function() {
+    const TITLE = "Create ONE female Filipino senior high school student character sprite for Coinections, a 2D isometric neighborhood life simulation game.\n\nCHARACTER APPEARANCE:\n- Cute medium-sized chibi proportions.\n- White short-sleeved school polo.\n- Green necktie.\n- Green school skirt.\n- Black school shoes.\n- Neat black hairstyle.\n- Friendly, youthful appearance.\n- Filipino student-inspired character design.\n\nART STYLE:\nMatch the supplied Coinections gameplay screenshot exactly: detailed Kairosoft-inspired isometric pixel art, clean dark pixel outlines, carefully clustered pixels, subtle shading, warm colors, and consistent pixel density.\n\nTECHNICAL REQUIREMENTS:\n- Target frame size: 32×48 pixels.\n- Transparent PNG background.\n- Full body visible.\n- Consistent proportions with the male student sprite.\n- Front-facing three-quarter isometric view.\n- No background, scenery, shadows, or additional characters.\n- No text or watermark.\n- No smooth vector art or 3D rendering.\n\nCreate one individual character sprite, not a character sheet. Preserve the uniform colors exactly.";
+    const GROUPS = [{"key":"default","spritesheetPath":"spritesheet.png","atlas":{"frames":{"idle_0000":{"frame":{"x":0,"y":0,"w":1423,"h":1423},"rotated":false,"trimmed":false,"spriteSourceSize":{"x":0,"y":0,"w":1423,"h":1423},"sourceSize":{"w":1423,"h":1423},"duration":1000}},"animations":{"idle":{"frames":["idle_0000"],"fps":1,"loop":true}},"meta":{"app":"https://spriteship.com","version":"1.0","image":"spritesheet.png","format":"RGBA8888","size":{"w":1423,"h":1423},"scale":"1","frameTags":[{"name":"idle","from":0,"to":0,"direction":"forward","color":"#000000ff"}]}}}];
+    const DEFAULT_FPS = 8;
+
+    const cv = document.getElementById('cv');
+    const ctx = cv.getContext('2d');
+    const groupSel = document.getElementById('group');
+    const groupLabel = document.getElementById('groupLabel');
+    const animSel = document.getElementById('anim');
+    const fpsInp = document.getElementById('fps');
+    const fpsVal = document.getElementById('fpsVal');
+    const scaleInp = document.getElementById('scale');
+    const scaleVal = document.getElementById('scaleVal');
+    const loopBtn = document.getElementById('loop');
+    const playBtn = document.getElementById('play');
+    const metaEl = document.getElementById('meta');
+    const errEl = document.getElementById('err');
+
+    function showError(msg) { errEl.hidden = false; errEl.textContent = msg; }
+
+    if (!GROUPS || GROUPS.length === 0) {
+      showError('Empty preview — no groups baked into this preview.html.');
+      return;
+    }
+
+    // Per-group state — sheet is loaded lazily on first selection so the
+    // user doesn't pay for groups they never look at.
+    const sheetCache = new Map(); // key -> HTMLImageElement | Error
+
+    let currentGroup = GROUPS[0];
+    let currentAnim = null;
+    let frameIdx = 0, last = 0, playing = true, loop = true, scale = 1, fps = DEFAULT_FPS;
+
+    if (GROUPS.length > 1) {
+      groupLabel.style.display = '';
+      for (const g of GROUPS) {
+        const opt = document.createElement('option');
+        opt.value = g.key;
+        opt.textContent = g.key;
+        groupSel.appendChild(opt);
+      }
+      groupSel.addEventListener('change', () => {
+        const g = GROUPS.find(x => x.key === groupSel.value);
+        if (g) setGroup(g);
+      });
+    }
+
+    function setGroup(g) {
+      currentGroup = g;
+      // Repopulate the animation dropdown for this group via safe DOM ops.
+      while (animSel.firstChild) animSel.removeChild(animSel.firstChild);
+      const animations = g.atlas.animations || {};
+      const animList = Object.keys(animations);
+      if (animList.length === 0) {
+        animations['(all frames)'] = { frames: Object.keys(g.atlas.frames || {}), fps: DEFAULT_FPS, loop: true };
+        animList.push('(all frames)');
+      }
+      for (const name of animList) {
+        const opt = document.createElement('option');
+        opt.value = name;
+        opt.textContent = name + ' (' + (animations[name].frames || []).length + ')';
+        animSel.appendChild(opt);
+      }
+      loadSheet(g);
+      setAnim(animList[0]);
+    }
+
+    function loadSheet(g) {
+      if (sheetCache.has(g.key)) return;
+      const im = new Image();
+      im.onload = () => { sheetCache.set(g.key, im); };
+      im.onerror = () => {
+        sheetCache.set(g.key, new Error('Image load failed: ' + g.spritesheetPath));
+        showError('Failed to load ' + g.spritesheetPath + '. Make sure this HTML is in the SAME folder as the spritesheet PNG.');
+      };
+      im.src = g.spritesheetPath;
+    }
+
+    function setAnim(name) {
+      const a = currentGroup.atlas.animations[name];
+      if (!a) return;
+      currentAnim = a;
+      currentAnim._name = name;
+      frameIdx = 0;
+      last = performance.now();
+      fps = a.fps || DEFAULT_FPS;
+      fpsInp.value = String(Math.min(30, Math.max(1, Math.round(fps))));
+      fpsVal.textContent = fpsInp.value;
+      // Pre-compute the tight max bounding box across every frame of this
+      // animation. The canvas uses THIS for sizing (not sourceSize) so it
+      // hugs the character instead of the full atlas cell — and the canvas
+      // stays stable across frames even when individual sprite bboxes vary.
+      let maxW = 0, maxH = 0;
+      for (const frameName of a.frames) {
+        const f = currentGroup.atlas.frames[frameName];
+        if (!f) continue;
+        const sss = f.spriteSourceSize || { w: f.frame.w, h: f.frame.h };
+        if (sss.w > maxW) maxW = sss.w;
+        if (sss.h > maxH) maxH = sss.h;
+      }
+      currentAnim._maxBboxW = Math.max(1, maxW);
+      currentAnim._maxBboxH = Math.max(1, maxH);
+      metaEl.textContent = currentGroup.key + ' · ' + name + ' · ' + a.frames.length + ' frames · default fps ' + fps + (a.loop === false ? ' · one-shot' : ' · looped');
+    }
+
+    animSel.addEventListener('change', () => setAnim(animSel.value));
+    fpsInp.addEventListener('input', () => { fps = +fpsInp.value; fpsVal.textContent = fpsInp.value; });
+    scaleInp.addEventListener('input', () => { scale = +scaleInp.value; scaleVal.textContent = scale + '×'; });
+    loopBtn.addEventListener('click', () => { loop = !loop; loopBtn.textContent = 'Loop: ' + (loop ? 'on' : 'off'); });
+    playBtn.addEventListener('click', () => { playing = !playing; playBtn.textContent = playing ? '⏸ Pause' : '▶ Play'; });
+
+    setGroup(GROUPS[0]);
+    requestAnimationFrame(tick);
+
+    function tick(t) {
+      requestAnimationFrame(tick);
+      const img = sheetCache.get(currentGroup.key);
+      if (!img || img instanceof Error || !currentAnim) return;
+      const interval = 1000 / fps;
+      if (playing && t - last >= interval) {
+        last = t;
+        frameIdx++;
+        if (frameIdx >= currentAnim.frames.length) {
+          if (loop || currentAnim.loop !== false) frameIdx = 0;
+          else { frameIdx = currentAnim.frames.length - 1; playing = false; playBtn.textContent = '▶ Play'; }
+        }
+      }
+      drawFrame(img);
+    }
+
+    function drawFrame(img) {
+      const name = currentAnim.frames[frameIdx];
+      const f = currentGroup.atlas.frames[name];
+      if (!f) return;
+      const src = f.frame;
+      const sss = f.spriteSourceSize || { x: 0, y: 0, w: src.w, h: src.h };
+      // Canvas is sized to the animation's TIGHT max bounding box (not the
+      // atlas cell's sourceSize) so the canvas hugs the character and stays
+      // stable across frames. Each frame's trimmed content is drawn centered
+      // within that box.
+      //
+      // IMPORTANT: SpriteShip atlases store the FULL cell (with transparent
+      // padding) in 'frame', and use 'spriteSourceSize' (sss) to mark where
+      // the actual character is within that cell. So the drawImage crop must
+      // be offset by sss.x/sss.y, and use sss.w/sss.h (not src.w/src.h) for
+      // both the source crop size AND the destination size.
+      const maxBboxW = currentAnim._maxBboxW || sss.w;
+      const maxBboxH = currentAnim._maxBboxH || sss.h;
+      const cw = maxBboxW * scale;
+      const ch = maxBboxH * scale;
+      if (cv.width !== Math.ceil(cw) || cv.height !== Math.ceil(ch)) {
+        cv.width = Math.ceil(cw);
+        cv.height = Math.ceil(ch);
+      }
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      ctx.imageSmoothingEnabled = false;
+      const sx = src.x + sss.x;
+      const sy = src.y + sss.y;
+      const sw = sss.w;
+      const sh = sss.h;
+      const drawX = Math.round((cw - sw * scale) / 2);
+      const drawY = Math.round((ch - sh * scale) / 2);
+      ctx.drawImage(
+        img,
+        sx, sy, sw, sh,
+        drawX, drawY, sw * scale, sh * scale,
+      );
+    }
+  })();
+  </script>
+</body>
+</html>

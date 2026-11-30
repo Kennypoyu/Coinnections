@@ -1,0 +1,2286 @@
+[gd_scene load_steps=69 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/school_tileset.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/vehicle.gd" id="2_scr"]
+[ext_resource type="Script" path="res://scripts/npc.gd" id="3_scr"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="4_scr"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/highschool.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/school building.png" id="6_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/elem school.png" id="7_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/college.png" id="8_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/karinderya1.png" id="9_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/wall1.png" id="10_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/gate.png" id="11_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/store.png" id="12_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/tindahan.png" id="13_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/bakery1.png" id="14_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/karinderya2.png" id="15_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house.png" id="16_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house4.png" id="17_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/kainan1.png" id="18_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house8.png" id="19_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/tindahan2.png" id="20_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house7.png" id="21_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/baranggay hall.png" id="22_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/chapel.png" id="23_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings2/house6.png" id="24_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/department store.png" id="25_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/grocery store.png" id="26_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/establishment/police sstation.png" id="27_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house3.png" id="28_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house9.png" id="29_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house12.png" id="30_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings1/house10.png" id="31_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/gazebo.png" id="32_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/concrete bench.png" id="33_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/garden.png" id="34_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/flowers.png" id="35_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/trash.png" id="36_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/tree.png" id="37_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/bananatree.png" id="38_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/basket.png" id="39_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/slide.png" id="40_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/swing.png" id="41_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/sidecart.png" id="42_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/park4.png" id="43_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/objects/hydrant.png" id="44_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/jeep1.png" id="45_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/car1.png" id="46_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/tricycle1.png" id="47_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/ejeep1.png" id="48_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/car3.png" id="49_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/angkas.png" id="50_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/jeep3.png" id="51_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/van1.png" id="52_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/car2.png" id="53_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/ejeep2.png" id="54_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/ebike1.png" id="55_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/familyvan.png" id="56_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/tricycle2.png" id="57_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/car4.png" id="58_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/jeep2.png" id="59_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/grab.png" id="60_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/ebike2.png" id="61_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/ejeep3.png" id="62_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vehicles/car5.png" id="63_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/characters/female_student.png" id="64_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/characters/male_student.png" id="65_tex"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_school"]
+texture = ExtResource("1_tex")
+texture_region_size = Vector2i(128, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_school"]
+tile_shape = 1
+tile_size = Vector2i(128, 64)
+sources/0 = SubResource("TileSetAtlasSource_school")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_char"]
+radius = 9.0
+
+[node name="School" type="Node2D"]
+
+[node name="Ground" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAACAAAAAAABAAAAAAADAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAALAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAANAAAAAAABAAEAAAAOAAAAAAADAAAAAAAPAAAAAAAEAAAAAAAQAAAAAAABAAEAAAARAAAAAAABAAAAAAASAAAAAAAAAAAAAAATAAAAAAAAAAAAAAAUAAAAAAABAAAAAAAVAAAAAAAAAAAAAAAWAAAAAAABAAAAAAAXAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAZAAAAAAAAAAAAAAAaAAAAAAAAAAAAAAAbAAAAAAABAAAAAAAcAAAAAAAAAAAAAAAdAAAAAAAAAAAAAAAeAAAAAAABAAAAAAAfAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAABAAEAAAAAAAAAAAACAAEAAAAAAAAAAAADAAEAAAAAAAAAAAAEAAEAAAABAAAAAAAFAAEAAAAAAAAAAAAGAAEAAAAAAAAAAAAHAAEAAAAAAAAAAAAIAAEAAAAAAAAAAAAJAAEAAAAAAAAAAAAKAAEAAAABAAAAAAALAAEAAAABAAAAAAAMAAEAAAAAAAAAAAANAAEAAAABAAEAAAAOAAEAAAACAAAAAAAPAAEAAAACAAAAAAAQAAEAAAABAAEAAAARAAEAAAAAAAAAAAASAAEAAAABAAAAAAATAAEAAAAAAAAAAAAUAAEAAAAAAAAAAAAVAAEAAAABAAAAAAAWAAEAAAAAAAAAAAAXAAEAAAAAAAAAAAAYAAEAAAAAAAAAAAAZAAEAAAABAAAAAAAaAAEAAAABAAAAAAAbAAEAAAAAAAAAAAAcAAEAAAABAAAAAAAdAAEAAAAAAAAAAAAeAAEAAAABAAAAAAAfAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAABAAIAAAAAAAAAAAACAAIAAAABAAAAAAADAAIAAAABAAAAAAAEAAIAAAAAAAAAAAAFAAIAAAABAAAAAAAGAAIAAAAAAAAAAAAHAAIAAAABAAAAAAAIAAIAAAABAAAAAAAJAAIAAAABAAAAAAAKAAIAAAABAAAAAAALAAIAAAAAAAAAAAAMAAIAAAAAAAAAAAANAAIAAAABAAEAAAAOAAIAAAADAAAAAAAPAAIAAAAEAAAAAAAQAAIAAAABAAEAAAARAAIAAAAAAAAAAAASAAIAAAAAAAAAAAATAAIAAAABAAAAAAAUAAIAAAAAAAAAAAAVAAIAAAAAAAAAAAAWAAIAAAAAAAAAAAAXAAIAAAABAAAAAAAYAAIAAAAAAAAAAAAZAAIAAAAAAAAAAAAaAAIAAAAAAAAAAAAbAAIAAAABAAAAAAAcAAIAAAABAAAAAAAdAAIAAAABAAAAAAAeAAIAAAAAAAAAAAAfAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAABAAMAAAABAAAAAAACAAMAAAABAAAAAAADAAMAAAAAAAAAAAAEAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAHAAMAAAAAAAAAAAAIAAMAAAAAAAAAAAAJAAMAAAAAAAAAAAAKAAMAAAAAAAAAAAALAAMAAAAAAAAAAAAMAAMAAAAAAAAAAAANAAMAAAABAAEAAAAOAAMAAAACAAAAAAAPAAMAAAACAAAAAAAQAAMAAAABAAEAAAARAAMAAAABAAAAAAASAAMAAAABAAAAAAATAAMAAAAAAAAAAAAUAAMAAAABAAAAAAAVAAMAAAABAAAAAAAWAAMAAAABAAAAAAAXAAMAAAABAAAAAAAYAAMAAAAAAAAAAAAZAAMAAAAAAAAAAAAaAAMAAAAAAAAAAAAbAAMAAAABAAAAAAAcAAMAAAAAAAAAAAAdAAMAAAAAAAAAAAAeAAMAAAAAAAAAAAAfAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAABAAQAAAAAAAAAAAACAAQAAAAAAAAAAAADAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAFAAQAAAAAAAAAAAAGAAQAAAAAAAAAAAAHAAQAAAABAAAAAAAIAAQAAAABAAAAAAAJAAQAAAAAAAAAAAAKAAQAAAAAAAAAAAALAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAANAAQAAAABAAEAAAAOAAQAAAADAAAAAAAPAAQAAAAEAAAAAAAQAAQAAAABAAEAAAARAAQAAAAAAAAAAAASAAQAAAAAAAAAAAATAAQAAAAAAAAAAAAUAAQAAAAAAAAAAAAVAAQAAAAAAAAAAAAWAAQAAAABAAAAAAAXAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAAZAAQAAAABAAAAAAAaAAQAAAAAAAAAAAAbAAQAAAAAAAAAAAAcAAQAAAAAAAAAAAAdAAQAAAAAAAAAAAAeAAQAAAAAAAAAAAAfAAQAAAABAAAAAAAAAAUAAAABAAAAAAABAAUAAAABAAAAAAACAAUAAAAAAAAAAAADAAUAAAAAAAAAAAAEAAUAAAAAAAAAAAAFAAUAAAABAAAAAAAGAAUAAAAAAAAAAAAHAAUAAAABAAAAAAAIAAUAAAAAAAAAAAAJAAUAAAAAAAAAAAAKAAUAAAABAAAAAAALAAUAAAABAAAAAAAMAAUAAAABAAAAAAANAAUAAAABAAEAAAAOAAUAAAACAAAAAAAPAAUAAAACAAAAAAAQAAUAAAABAAEAAAARAAUAAAAAAAAAAAASAAUAAAAAAAAAAAATAAUAAAAAAAAAAAAUAAUAAAAAAAAAAAAVAAUAAAAAAAAAAAAWAAUAAAAAAAAAAAAXAAUAAAABAAAAAAAYAAUAAAABAAAAAAAZAAUAAAAAAAAAAAAaAAUAAAABAAAAAAAbAAUAAAABAAAAAAAcAAUAAAABAAAAAAAdAAUAAAAAAAAAAAAeAAUAAAAAAAAAAAAfAAUAAAAAAAAAAAAAAAYAAAAAAAAAAAABAAYAAAAAAAAAAAACAAYAAAABAAAAAAADAAYAAAABAAAAAAAEAAYAAAABAAAAAAAFAAYAAAAAAAAAAAAGAAYAAAABAAAAAAAHAAYAAAABAAAAAAAIAAYAAAAAAAAAAAAJAAYAAAABAAAAAAAKAAYAAAABAAAAAAALAAYAAAABAAAAAAAMAAYAAAABAAAAAAANAAYAAAABAAEAAAAOAAYAAAADAAAAAAAPAAYAAAAEAAAAAAAQAAYAAAABAAEAAAARAAYAAAABAAAAAAASAAYAAAABAAAAAAATAAYAAAAAAAAAAAAUAAYAAAAAAAAAAAAVAAYAAAABAAAAAAAWAAYAAAABAAAAAAAXAAYAAAAAAAAAAAAYAAYAAAAAAAAAAAAZAAYAAAAAAAAAAAAaAAYAAAABAAAAAAAbAAYAAAABAAAAAAAcAAYAAAAAAAAAAAAdAAYAAAABAAAAAAAeAAYAAAABAAAAAAAfAAYAAAABAAAAAAAAAAcAAAAAAAAAAAABAAcAAAAAAAAAAAACAAcAAAAAAAAAAAADAAcAAAAAAAAAAAAEAAcAAAABAAAAAAAFAAcAAAABAAAAAAAGAAcAAAAAAAAAAAAHAAcAAAABAAAAAAAIAAcAAAAAAAAAAAAJAAcAAAABAAAAAAAKAAcAAAABAAAAAAALAAcAAAAAAAAAAAAMAAcAAAAAAAAAAAANAAcAAAABAAEAAAAOAAcAAAACAAAAAAAPAAcAAAACAAAAAAAQAAcAAAABAAEAAAARAAcAAAAAAAAAAAASAAcAAAAAAAAAAAATAAcAAAABAAAAAAAUAAcAAAAAAAAAAAAVAAcAAAAAAAAAAAAWAAcAAAAAAAAAAAAXAAcAAAABAAAAAAAYAAcAAAAAAAAAAAAZAAcAAAABAAAAAAAaAAcAAAAAAAAAAAAbAAcAAAAAAAAAAAAcAAcAAAAAAAAAAAAdAAcAAAAAAAAAAAAeAAcAAAAAAAAAAAAfAAcAAAAAAAAAAAAAAAgAAAAAAAAAAAABAAgAAAABAAAAAAACAAgAAAAAAAAAAAADAAgAAAAAAAAAAAAEAAgAAAABAAAAAAAFAAgAAAAAAAAAAAAGAAgAAAAAAAAAAAAHAAgAAAAAAAAAAAAIAAgAAAAAAAAAAAAJAAgAAAABAAAAAAAKAAgAAAAAAAAAAAALAAgAAAAAAAAAAAAMAAgAAAAAAAAAAAANAAgAAAABAAEAAAAOAAgAAAADAAAAAAAPAAgAAAAEAAAAAAAQAAgAAAABAAEAAAARAAgAAAABAAAAAAASAAgAAAABAAAAAAATAAgAAAAAAAAAAAAUAAgAAAABAAAAAAAVAAgAAAAAAAAAAAAWAAgAAAAAAAAAAAAXAAgAAAABAAAAAAAYAAgAAAAAAAAAAAAZAAgAAAAAAAAAAAAaAAgAAAAAAAAAAAAbAAgAAAABAAAAAAAcAAgAAAABAAAAAAAdAAgAAAABAAAAAAAeAAgAAAABAAAAAAAfAAgAAAAAAAAAAAAAAAkAAAAAAAAAAAABAAkAAAABAAAAAAACAAkAAAABAAAAAAADAAkAAAAAAAAAAAAEAAkAAAAAAAAAAAAFAAkAAAAAAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAIAAkAAAAAAAAAAAAJAAkAAAABAAAAAAAKAAkAAAABAAAAAAALAAkAAAABAAAAAAAMAAkAAAAAAAAAAAANAAkAAAABAAEAAAAOAAkAAAACAAAAAAAPAAkAAAACAAAAAAAQAAkAAAABAAEAAAARAAkAAAABAAAAAAASAAkAAAAAAAAAAAATAAkAAAABAAAAAAAUAAkAAAAAAAAAAAAVAAkAAAAAAAAAAAAWAAkAAAABAAAAAAAXAAkAAAABAAAAAAAYAAkAAAAAAAAAAAAZAAkAAAAAAAAAAAAaAAkAAAAAAAAAAAAbAAkAAAAAAAAAAAAcAAkAAAAAAAAAAAAdAAkAAAAAAAAAAAAeAAkAAAABAAAAAAAfAAkAAAAAAAAAAAAAAAoAAAAAAAAAAAABAAoAAAAAAAAAAAACAAoAAAAAAAAAAAADAAoAAAAAAAAAAAAEAAoAAAABAAAAAAAFAAoAAAAAAAAAAAAGAAoAAAAAAAAAAAAHAAoAAAABAAAAAAAIAAoAAAABAAAAAAAJAAoAAAABAAAAAAAKAAoAAAAAAAAAAAALAAoAAAAAAAAAAAAMAAoAAAAAAAAAAAANAAoAAAABAAEAAAAOAAoAAAAHAAAAAAAPAAoAAAAHAAAAAAAQAAoAAAABAAEAAAARAAoAAAABAAAAAAASAAoAAAABAAAAAAATAAoAAAAAAAAAAAAUAAoAAAAAAAAAAAAVAAoAAAABAAAAAAAWAAoAAAAAAAAAAAAXAAoAAAABAAAAAAAYAAoAAAAAAAAAAAAZAAoAAAAAAAAAAAAaAAoAAAABAAAAAAAbAAoAAAAAAAAAAAAcAAoAAAAAAAAAAAAdAAoAAAABAAAAAAAeAAoAAAABAAAAAAAfAAoAAAABAAAAAAAAAAsAAAAAAAAAAAABAAsAAAABAAAAAAACAAsAAAAAAAAAAAADAAsAAAABAAAAAAAEAAsAAAAAAAAAAAAFAAsAAAAAAAAAAAAGAAsAAAAAAAAAAAAHAAsAAAABAAAAAAAIAAsAAAAAAAAAAAAJAAsAAAAAAAAAAAAKAAsAAAAAAAAAAAALAAsAAAAAAAAAAAAMAAsAAAAAAAAAAAANAAsAAAABAAEAAAAOAAsAAAACAAAAAAAPAAsAAAACAAAAAAAQAAsAAAABAAEAAAARAAsAAAAAAAAAAAASAAsAAAABAAAAAAATAAsAAAAAAAAAAAAUAAsAAAAAAAAAAAAVAAsAAAAAAAAAAAAWAAsAAAAAAAAAAAAXAAsAAAAAAAAAAAAYAAsAAAAAAAAAAAAZAAsAAAAAAAAAAAAaAAsAAAABAAAAAAAbAAsAAAAAAAAAAAAcAAsAAAAAAAAAAAAdAAsAAAAAAAAAAAAeAAsAAAABAAAAAAAfAAsAAAAAAAAAAAAAAAwAAAABAAAAAAABAAwAAAAAAAAAAAACAAwAAAAAAAAAAAADAAwAAAABAAAAAAAEAAwAAAAAAAAAAAAFAAwAAAAAAAAAAAAGAAwAAAABAAAAAAAHAAwAAAABAAAAAAAIAAwAAAAAAAAAAAAJAAwAAAABAAAAAAAKAAwAAAABAAAAAAALAAwAAAABAAAAAAAMAAwAAAAAAAAAAAANAAwAAAABAAEAAAAOAAwAAAADAAAAAAAPAAwAAAAEAAAAAAAQAAwAAAABAAEAAAARAAwAAAABAAAAAAASAAwAAAAAAAAAAAATAAwAAAAAAAAAAAAUAAwAAAAAAAAAAAAVAAwAAAABAAAAAAAWAAwAAAABAAAAAAAXAAwAAAABAAAAAAAYAAwAAAAAAAAAAAAZAAwAAAAAAAAAAAAaAAwAAAAAAAAAAAAbAAwAAAAAAAAAAAAcAAwAAAAAAAAAAAAdAAwAAAAAAAAAAAAeAAwAAAAAAAAAAAAfAAwAAAABAAAAAAAAAA0AAAABAAAAAAABAA0AAAAAAAAAAAACAA0AAAAAAAAAAAADAA0AAAABAAAAAAAEAA0AAAAAAAAAAAAFAA0AAAAAAAAAAAAGAA0AAAAAAAAAAAAHAA0AAAAAAAAAAAAIAA0AAAAAAAAAAAAJAA0AAAAAAAAAAAAKAA0AAAAAAAAAAAALAA0AAAAAAAAAAAAMAA0AAAAAAAAAAAANAA0AAAABAAEAAAAOAA0AAAACAAAAAAAPAA0AAAACAAAAAAAQAA0AAAABAAEAAAARAA0AAAABAAEAAAASAA0AAAABAAEAAAATAA0AAAABAAEAAAAUAA0AAAABAAEAAAAVAA0AAAABAAEAAAAWAA0AAAABAAEAAAAXAA0AAAABAAEAAAAYAA0AAAABAAEAAAAZAA0AAAABAAEAAAAaAA0AAAABAAEAAAAbAA0AAAABAAEAAAAcAA0AAAABAAEAAAAdAA0AAAABAAEAAAAeAA0AAAABAAEAAAAfAA0AAAABAAEAAAAAAA4AAAAAAAAAAAABAA4AAAABAAAAAAACAA4AAAABAAAAAAADAA4AAAABAAAAAAAEAA4AAAABAAAAAAAFAA4AAAABAAAAAAAGAA4AAAAAAAAAAAAHAA4AAAAAAAAAAAAIAA4AAAAAAAAAAAAJAA4AAAABAAAAAAAKAA4AAAABAAAAAAALAA4AAAABAAAAAAAMAA4AAAAAAAAAAAANAA4AAAABAAEAAAAOAA4AAAACAAAAAAAPAA4AAAACAAAAAAAQAA4AAAAFAAAAAAARAA4AAAACAAAAAAASAA4AAAAFAAAAAAATAA4AAAACAAAAAAAUAA4AAAAAAAEAAAAVAA4AAAACAAAAAAAWAA4AAAAFAAAAAAAXAA4AAAACAAAAAAAYAA4AAAAFAAAAAAAZAA4AAAACAAAAAAAaAA4AAAAFAAAAAAAbAA4AAAACAAAAAAAcAA4AAAAFAAAAAAAdAA4AAAACAAAAAAAeAA4AAAAFAAAAAAAfAA4AAAACAAAAAAAAAA8AAAABAAAAAAABAA8AAAAAAAAAAAACAA8AAAABAAAAAAADAA8AAAACAAEAAAAEAA8AAAACAAEAAAAFAA8AAAACAAEAAAAGAA8AAAACAAEAAAAHAA8AAAACAAEAAAAIAA8AAAACAAEAAAAJAA8AAAACAAEAAAAKAA8AAAACAAEAAAALAA8AAAACAAEAAAAMAA8AAAAAAAAAAAANAA8AAAABAAEAAAAOAA8AAAACAAAAAAAPAA8AAAACAAAAAAAQAA8AAAAGAAAAAAARAA8AAAACAAAAAAASAA8AAAAGAAAAAAATAA8AAAACAAAAAAAUAA8AAAAAAAEAAAAVAA8AAAACAAAAAAAWAA8AAAAGAAAAAAAXAA8AAAACAAAAAAAYAA8AAAAGAAAAAAAZAA8AAAACAAAAAAAaAA8AAAAGAAAAAAAbAA8AAAACAAAAAAAcAA8AAAAGAAAAAAAdAA8AAAACAAAAAAAeAA8AAAAGAAAAAAAfAA8AAAACAAAAAAAAABAAAAAAAAAAAAABABAAAAAAAAAAAAACABAAAAABAAAAAAADABAAAAACAAEAAAAEABAAAAACAAEAAAAFABAAAAACAAEAAAAGABAAAAACAAEAAAAHABAAAAACAAEAAAAIABAAAAACAAEAAAAJABAAAAACAAEAAAAKABAAAAACAAEAAAALABAAAAACAAEAAAAMABAAAAAAAAAAAAANABAAAAABAAEAAAAOABAAAAADAAAAAAAPABAAAAAEAAAAAAAQABAAAAABAAEAAAARABAAAAABAAEAAAASABAAAAABAAEAAAATABAAAAABAAEAAAAUABAAAAABAAEAAAAVABAAAAABAAEAAAAWABAAAAABAAEAAAAXABAAAAABAAEAAAAYABAAAAABAAEAAAAZABAAAAABAAEAAAAaABAAAAABAAEAAAAbABAAAAABAAEAAAAcABAAAAABAAEAAAAdABAAAAABAAEAAAAeABAAAAABAAEAAAAfABAAAAABAAEAAAAAABEAAAAAAAAAAAABABEAAAAAAAAAAAACABEAAAAAAAAAAAADABEAAAACAAEAAAAEABEAAAACAAEAAAAFABEAAAACAAEAAAAGABEAAAACAAEAAAAHABEAAAACAAEAAAAIABEAAAACAAEAAAAJABEAAAACAAEAAAAKABEAAAACAAEAAAALABEAAAACAAEAAAAMABEAAAAAAAAAAAANABEAAAABAAEAAAAOABEAAAACAAAAAAAPABEAAAACAAAAAAAQABEAAAABAAEAAAARABEAAAAAAAAAAAASABEAAAAAAAAAAAATABEAAAAAAAAAAAAUABEAAAAAAAAAAAAVABEAAAABAAAAAAAWABEAAAAAAAAAAAAXABEAAAABAAAAAAAYABEAAAAAAAAAAAAZABEAAAAAAAAAAAAaABEAAAAAAAAAAAAbABEAAAAAAAAAAAAcABEAAAAAAAAAAAAdABEAAAABAAAAAAAeABEAAAABAAAAAAAfABEAAAABAAAAAAAAABIAAAABAAAAAAABABIAAAABAAAAAAACABIAAAABAAAAAAADABIAAAACAAEAAAAEABIAAAACAAEAAAAFABIAAAACAAEAAAAGABIAAAACAAEAAAAHABIAAAACAAEAAAAIABIAAAACAAEAAAAJABIAAAACAAEAAAAKABIAAAACAAEAAAALABIAAAACAAEAAAAMABIAAAABAAAAAAANABIAAAABAAEAAAAOABIAAAADAAAAAAAPABIAAAAEAAAAAAAQABIAAAABAAEAAAARABIAAAABAAAAAAASABIAAAABAAAAAAATABIAAAAAAAAAAAAUABIAAAABAAAAAAAVABIAAAAAAAAAAAAWABIAAAAAAAAAAAAXABIAAAAAAAAAAAAYABIAAAAAAAAAAAAZABIAAAAAAAAAAAAaABIAAAAAAAAAAAAbABIAAAABAAAAAAAcABIAAAAAAAAAAAAdABIAAAAAAAAAAAAeABIAAAABAAAAAAAfABIAAAABAAAAAAAAABMAAAAAAAAAAAABABMAAAAAAAAAAAACABMAAAAAAAAAAAADABMAAAACAAEAAAAEABMAAAACAAEAAAAFABMAAAACAAEAAAAGABMAAAACAAEAAAAHABMAAAACAAEAAAAIABMAAAACAAEAAAAJABMAAAACAAEAAAAKABMAAAACAAEAAAALABMAAAACAAEAAAAMABMAAAAAAAAAAAANABMAAAABAAEAAAAOABMAAAAHAAAAAAAPABMAAAAHAAAAAAAQABMAAAABAAEAAAARABMAAAAAAAAAAAASABMAAAABAAAAAAATABMAAAAAAAAAAAAUABMAAAAAAAAAAAAVABMAAAABAAAAAAAWABMAAAABAAAAAAAXABMAAAAAAAAAAAAYABMAAAAAAAAAAAAZABMAAAAAAAAAAAAaABMAAAAAAAAAAAAbABMAAAAAAAAAAAAcABMAAAABAAAAAAAdABMAAAABAAAAAAAeABMAAAABAAAAAAAfABMAAAAAAAAAAAAAABQAAAAAAAAAAAABABQAAAABAAAAAAACABQAAAABAAAAAAADABQAAAACAAEAAAAEABQAAAACAAEAAAAFABQAAAACAAEAAAAGABQAAAACAAEAAAAHABQAAAACAAEAAAAIABQAAAACAAEAAAAJABQAAAACAAEAAAAKABQAAAACAAEAAAALABQAAAACAAEAAAAMABQAAAAAAAAAAAANABQAAAABAAEAAAAOABQAAAADAAAAAAAPABQAAAAEAAAAAAAQABQAAAABAAEAAAARABQAAAABAAAAAAASABQAAAABAAAAAAATABQAAAABAAAAAAAUABQAAAAAAAAAAAAVABQAAAAAAAAAAAAWABQAAAAAAAAAAAAXABQAAAABAAAAAAAYABQAAAAAAAAAAAAZABQAAAABAAAAAAAaABQAAAABAAAAAAAbABQAAAAAAAAAAAAcABQAAAAAAAAAAAAdABQAAAAAAAAAAAAeABQAAAABAAAAAAAfABQAAAABAAAAAAAAABUAAAAAAAAAAAABABUAAAAAAAAAAAACABUAAAAAAAAAAAADABUAAAACAAEAAAAEABUAAAACAAEAAAAFABUAAAACAAEAAAAGABUAAAACAAEAAAAHABUAAAACAAEAAAAIABUAAAACAAEAAAAJABUAAAACAAEAAAAKABUAAAACAAEAAAALABUAAAACAAEAAAAMABUAAAACAAEAAAANABUAAAABAAEAAAAOABUAAAACAAAAAAAPABUAAAACAAAAAAAQABUAAAABAAEAAAARABUAAAABAAAAAAASABUAAAAAAAAAAAATABUAAAAAAAAAAAAUABUAAAAAAAAAAAAVABUAAAABAAAAAAAWABUAAAAAAAAAAAAXABUAAAAAAAAAAAAYABUAAAABAAAAAAAZABUAAAABAAAAAAAaABUAAAAAAAAAAAAbABUAAAAAAAAAAAAcABUAAAAAAAAAAAAdABUAAAAAAAAAAAAeABUAAAABAAAAAAAfABUAAAAAAAAAAAAAABYAAAABAAAAAAABABYAAAABAAAAAAACABYAAAAAAAAAAAADABYAAAACAAEAAAAEABYAAAACAAEAAAAFABYAAAACAAEAAAAGABYAAAACAAEAAAAHABYAAAACAAEAAAAIABYAAAACAAEAAAAJABYAAAACAAEAAAAKABYAAAACAAEAAAALABYAAAACAAEAAAAMABYAAAACAAEAAAANABYAAAABAAEAAAAOABYAAAADAAAAAAAPABYAAAAEAAAAAAAQABYAAAABAAEAAAARABYAAAABAAAAAAASABYAAAAAAAAAAAATABYAAAAAAAAAAAAUABYAAAAAAAAAAAAVABYAAAABAAAAAAAWABYAAAAAAAAAAAAXABYAAAAAAAAAAAAYABYAAAAAAAAAAAAZABYAAAAAAAAAAAAaABYAAAABAAAAAAAbABYAAAABAAAAAAAcABYAAAABAAAAAAAdABYAAAABAAAAAAAeABYAAAABAAAAAAAfABYAAAAAAAAAAAAAABcAAAAAAAAAAAABABcAAAABAAAAAAACABcAAAABAAAAAAADABcAAAAAAAAAAAAEABcAAAABAAAAAAAFABcAAAAAAAAAAAAGABcAAAAAAAAAAAAHABcAAAAAAAAAAAAIABcAAAAAAAAAAAAJABcAAAAAAAAAAAAKABcAAAAAAAAAAAALABcAAAAAAAAAAAAMABcAAAABAAAAAAANABcAAAABAAEAAAAOABcAAAACAAAAAAAPABcAAAACAAAAAAAQABcAAAABAAEAAAARABcAAAABAAAAAAASABcAAAABAAAAAAATABcAAAAAAAAAAAAUABcAAAAAAAAAAAAVABcAAAAAAAAAAAAWABcAAAAAAAAAAAAXABcAAAABAAAAAAAYABcAAAAAAAAAAAAZABcAAAAAAAAAAAAaABcAAAABAAAAAAAbABcAAAAAAAAAAAAcABcAAAAAAAAAAAAdABcAAAABAAAAAAAeABcAAAABAAAAAAAfABcAAAAAAAAAAAAAABgAAAAAAAAAAAABABgAAAAAAAAAAAACABgAAAABAAIAAAADABgAAAAHAAEAAAAEABgAAAAHAAEAAAAFABgAAAAHAAEAAAAGABgAAAACAAIAAAAHABgAAAAAAAAAAAAIABgAAAABAAAAAAAJABgAAAADAAEAAAAKABgAAAADAAEAAAALABgAAAADAAEAAAAMABgAAAAAAAAAAAANABgAAAABAAEAAAAOABgAAAADAAAAAAAPABgAAAAEAAAAAAAQABgAAAABAAEAAAARABgAAAABAAAAAAASABgAAAABAAAAAAATABgAAAAAAAAAAAAUABgAAAAAAAAAAAAVABgAAAAAAAAAAAAWABgAAAABAAAAAAAXABgAAAABAAAAAAAYABgAAAAAAAAAAAAZABgAAAAAAAAAAAAaABgAAAAAAAAAAAAbABgAAAAAAAAAAAAcABgAAAABAAAAAAAdABgAAAAAAAAAAAAeABgAAAABAAAAAAAfABgAAAABAAAAAAAAABkAAAABAAAAAAABABkAAAABAAAAAAACABkAAAAFAAEAAAADABkAAAAEAAEAAAAEABkAAAAFAAIAAAAFABkAAAAEAAEAAAAGABkAAAAGAAEAAAAHABkAAAAAAAAAAAAIABkAAAAAAAAAAAAJABkAAAADAAEAAAAKABkAAAADAAEAAAALABkAAAADAAEAAAAMABkAAAAAAAAAAAANABkAAAABAAEAAAAOABkAAAACAAAAAAAPABkAAAACAAAAAAAQABkAAAABAAEAAAARABkAAAABAAAAAAASABkAAAAAAAAAAAATABkAAAAAAAAAAAAUABkAAAAAAAAAAAAVABkAAAAAAAAAAAAWABkAAAABAAAAAAAXABkAAAAAAAAAAAAYABkAAAAAAAAAAAAZABkAAAAAAAAAAAAaABkAAAABAAAAAAAbABkAAAABAAAAAAAcABkAAAABAAAAAAAdABkAAAABAAAAAAAeABkAAAABAAAAAAAfABkAAAAAAAAAAAAAABoAAAABAAAAAAABABoAAAAAAAAAAAACABoAAAAFAAEAAAADABoAAAAEAAEAAAAEABoAAAAFAAIAAAAFABoAAAAEAAEAAAAGABoAAAAGAAEAAAAHABoAAAAAAAAAAAAIABoAAAAAAAAAAAAJABoAAAADAAEAAAAKABoAAAADAAEAAAALABoAAAADAAEAAAAMABoAAAAAAAAAAAANABoAAAABAAEAAAAOABoAAAADAAAAAAAPABoAAAAEAAAAAAAQABoAAAABAAEAAAARABoAAAABAAAAAAASABoAAAABAAAAAAATABoAAAAAAAAAAAAUABoAAAAAAAAAAAAVABoAAAABAAAAAAAWABoAAAABAAAAAAAXABoAAAABAAAAAAAYABoAAAAAAAAAAAAZABoAAAAAAAAAAAAaABoAAAAAAAAAAAAbABoAAAAAAAAAAAAcABoAAAABAAAAAAAdABoAAAAAAAAAAAAeABoAAAABAAAAAAAfABoAAAAAAAAAAAAAABsAAAABAAAAAAABABsAAAAAAAAAAAACABsAAAAFAAEAAAADABsAAAAEAAEAAAAEABsAAAAFAAIAAAAFABsAAAAEAAEAAAAGABsAAAAGAAEAAAAHABsAAAABAAAAAAAIABsAAAAAAAAAAAAJABsAAAADAAEAAAAKABsAAAADAAEAAAALABsAAAADAAEAAAAMABsAAAAAAAAAAAANABsAAAABAAEAAAAOABsAAAACAAAAAAAPABsAAAACAAAAAAAQABsAAAABAAEAAAARABsAAAAAAAAAAAASABsAAAABAAAAAAATABsAAAAAAAAAAAAUABsAAAAAAAAAAAAVABsAAAAAAAAAAAAWABsAAAABAAAAAAAXABsAAAAAAAAAAAAYABsAAAAAAAAAAAAZABsAAAAAAAAAAAAaABsAAAAAAAAAAAAbABsAAAAAAAAAAAAcABsAAAABAAAAAAAdABsAAAAAAAAAAAAeABsAAAAAAAAAAAAfABsAAAABAAAAAAAAABwAAAAAAAAAAAABABwAAAAAAAAAAAACABwAAAAFAAEAAAADABwAAAAEAAEAAAAEABwAAAAFAAIAAAAFABwAAAAEAAEAAAAGABwAAAAGAAEAAAAHABwAAAAAAAAAAAAIABwAAAABAAAAAAAJABwAAAADAAEAAAAKABwAAAADAAEAAAALABwAAAADAAEAAAAMABwAAAABAAAAAAANABwAAAABAAEAAAAOABwAAAADAAAAAAAPABwAAAAEAAAAAAAQABwAAAABAAEAAAARABwAAAABAAAAAAASABwAAAAAAAAAAAATABwAAAABAAAAAAAUABwAAAAAAAAAAAAVABwAAAAAAAAAAAAWABwAAAAAAAAAAAAXABwAAAAAAAAAAAAYABwAAAABAAAAAAAZABwAAAABAAAAAAAaABwAAAAAAAAAAAAbABwAAAABAAAAAAAcABwAAAAAAAAAAAAdABwAAAAAAAAAAAAeABwAAAAAAAAAAAAfABwAAAAAAAAAAAAAAB0AAAAAAAAAAAABAB0AAAABAAAAAAACAB0AAAADAAIAAAADAB0AAAAAAAIAAAAEAB0AAAAAAAIAAAAFAB0AAAAAAAIAAAAGAB0AAAAEAAIAAAAHAB0AAAAAAAAAAAAIAB0AAAABAAAAAAAJAB0AAAADAAEAAAAKAB0AAAADAAEAAAALAB0AAAADAAEAAAAMAB0AAAABAAAAAAANAB0AAAABAAEAAAAOAB0AAAACAAAAAAAPAB0AAAACAAAAAAAQAB0AAAABAAEAAAARAB0AAAAAAAAAAAASAB0AAAABAAAAAAATAB0AAAAAAAAAAAAUAB0AAAAAAAAAAAAVAB0AAAABAAAAAAAWAB0AAAABAAAAAAAXAB0AAAAAAAAAAAAYAB0AAAAAAAAAAAAZAB0AAAAAAAAAAAAaAB0AAAAAAAAAAAAbAB0AAAAAAAAAAAAcAB0AAAAAAAAAAAAdAB0AAAAAAAAAAAAeAB0AAAABAAAAAAAfAB0AAAABAAAAAAAAAB4AAAAAAAAAAAABAB4AAAAAAAAAAAACAB4AAAABAAAAAAADAB4AAAAAAAAAAAAEAB4AAAABAAAAAAAFAB4AAAAAAAAAAAAGAB4AAAAAAAAAAAAHAB4AAAAAAAAAAAAIAB4AAAABAAAAAAAJAB4AAAAAAAAAAAAKAB4AAAAAAAAAAAALAB4AAAAAAAAAAAAMAB4AAAAAAAAAAAANAB4AAAABAAEAAAAOAB4AAAADAAAAAAAPAB4AAAAEAAAAAAAQAB4AAAABAAEAAAARAB4AAAABAAAAAAASAB4AAAAAAAAAAAATAB4AAAAAAAAAAAAUAB4AAAABAAAAAAAVAB4AAAABAAAAAAAWAB4AAAAAAAAAAAAXAB4AAAAAAAAAAAAYAB4AAAAAAAAAAAAZAB4AAAAAAAAAAAAaAB4AAAAAAAAAAAAbAB4AAAAAAAAAAAAcAB4AAAAAAAAAAAAdAB4AAAAAAAAAAAAeAB4AAAAAAAAAAAAfAB4AAAAAAAAAAAAAAB8AAAABAAAAAAABAB8AAAAAAAAAAAACAB8AAAABAAAAAAADAB8AAAABAAAAAAAEAB8AAAAAAAAAAAAFAB8AAAAAAAAAAAAGAB8AAAAAAAAAAAAHAB8AAAAAAAAAAAAIAB8AAAABAAAAAAAJAB8AAAAAAAAAAAAKAB8AAAABAAAAAAALAB8AAAABAAAAAAAMAB8AAAABAAAAAAANAB8AAAABAAEAAAAOAB8AAAACAAAAAAAPAB8AAAACAAAAAAAQAB8AAAABAAEAAAARAB8AAAABAAAAAAASAB8AAAABAAAAAAATAB8AAAAAAAAAAAAUAB8AAAABAAAAAAAVAB8AAAABAAAAAAAWAB8AAAAAAAAAAAAXAB8AAAAAAAAAAAAYAB8AAAABAAAAAAAZAB8AAAAAAAAAAAAaAB8AAAABAAAAAAAbAB8AAAAAAAAAAAAcAB8AAAABAAAAAAAdAB8AAAAAAAAAAAAeAB8AAAAAAAAAAAAfAB8AAAABAAAAAAA=")
+tile_set = SubResource("TileSet_school")
+
+[node name="YSort" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Highschool" type="StaticBody2D" parent="YSort"]
+position = Vector2(-64, 384)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Highschool"]
+texture = ExtResource("5_tex")
+centered = false
+offset = Vector2(-245.5, -352)
+scale = Vector2(1.0115, 1.0115)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Highschool"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="Schoolbuilding" type="StaticBody2D" parent="YSort"]
+position = Vector2(256, 544)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Schoolbuilding"]
+texture = ExtResource("6_tex")
+centered = false
+offset = Vector2(-244, -385)
+scale = Vector2(1.0177, 1.0177)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Schoolbuilding"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="Elemschool" type="StaticBody2D" parent="YSort"]
+position = Vector2(-448, 576)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Elemschool"]
+texture = ExtResource("7_tex")
+centered = false
+offset = Vector2(-244.5, -370)
+scale = Vector2(1.0156, 1.0156)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Elemschool"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="College" type="StaticBody2D" parent="YSort"]
+position = Vector2(-128, 736)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/College"]
+texture = ExtResource("8_tex")
+centered = false
+offset = Vector2(-231, -402)
+scale = Vector2(1.0750, 1.0750)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/College"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="Canteen" type="StaticBody2D" parent="YSort"]
+position = Vector2(-960, 1216)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Canteen"]
+texture = ExtResource("9_tex")
+centered = false
+offset = Vector2(-197.5, -289)
+scale = Vector2(0.9430, 0.9430)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Canteen"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Wall" type="StaticBody2D" parent="YSort"]
+position = Vector2(608, 464)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall2" type="StaticBody2D" parent="YSort"]
+position = Vector2(480, 528)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall2"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall2"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall3" type="StaticBody2D" parent="YSort"]
+position = Vector2(352, 592)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall3"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall3"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall4" type="StaticBody2D" parent="YSort"]
+position = Vector2(224, 656)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall4"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall4"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall5" type="StaticBody2D" parent="YSort"]
+position = Vector2(96, 720)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall5"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall5"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall6" type="StaticBody2D" parent="YSort"]
+position = Vector2(-32, 784)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall6"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall6"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall7" type="StaticBody2D" parent="YSort"]
+position = Vector2(-160, 848)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall7"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall7"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall8" type="StaticBody2D" parent="YSort"]
+position = Vector2(-288, 912)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall8"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall8"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall9" type="StaticBody2D" parent="YSort"]
+position = Vector2(-416, 976)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall9"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall9"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall10" type="StaticBody2D" parent="YSort"]
+position = Vector2(-736, 1136)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall10"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall10"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall11" type="StaticBody2D" parent="YSort"]
+position = Vector2(-864, 1200)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall11"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall11"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall12" type="StaticBody2D" parent="YSort"]
+position = Vector2(-992, 1264)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall12"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall12"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall13" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1120, 1328)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall13"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall13"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Schoolgate" type="StaticBody2D" parent="YSort"]
+position = Vector2(-608, 1072)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Schoolgate"]
+texture = ExtResource("11_tex")
+centered = false
+offset = Vector2(-166, -262.08)
+scale = Vector2(0.4000, 0.4000)
+
+[node name="CollisionPillar1" type="CollisionPolygon2D" parent="YSort/Schoolgate"]
+polygon = PackedVector2Array(64, -42.24, 84.48, -32, 64, -21.76, 43.52, -32)
+
+[node name="CollisionPillar2" type="CollisionPolygon2D" parent="YSort/Schoolgate"]
+polygon = PackedVector2Array(-64, 21.76, -43.52, 32, -64, 42.24, -84.48, 32)
+
+[node name="Wall14" type="StaticBody2D" parent="YSort"]
+position = Vector2(-32, 112)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall14"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall14"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall15" type="StaticBody2D" parent="YSort"]
+position = Vector2(96, 176)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall15"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall15"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall16" type="StaticBody2D" parent="YSort"]
+position = Vector2(224, 240)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall16"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall16"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall17" type="StaticBody2D" parent="YSort"]
+position = Vector2(352, 304)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall17"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall17"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall18" type="StaticBody2D" parent="YSort"]
+position = Vector2(480, 368)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall18"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall18"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall19" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1888, 1040)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall19"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall19"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall20" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1760, 1104)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall20"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall20"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall21" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1632, 1168)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall21"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall21"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall22" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1504, 1232)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall22"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall22"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall23" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1376, 1296)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall23"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall23"]
+polygon = PackedVector2Array(-53.76, -37.12, 74.24, 26.88, 53.76, 37.12, -74.24, -26.88)
+
+[node name="Wall24" type="StaticBody2D" parent="YSort"]
+position = Vector2(-96, 112)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall24"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall24"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall25" type="StaticBody2D" parent="YSort"]
+position = Vector2(-224, 176)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall25"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall25"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall26" type="StaticBody2D" parent="YSort"]
+position = Vector2(-352, 240)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall26"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall26"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall27" type="StaticBody2D" parent="YSort"]
+position = Vector2(-480, 304)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall27"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall27"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall28" type="StaticBody2D" parent="YSort"]
+position = Vector2(-608, 368)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall28"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall28"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall29" type="StaticBody2D" parent="YSort"]
+position = Vector2(-736, 432)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall29"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall29"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall30" type="StaticBody2D" parent="YSort"]
+position = Vector2(-864, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall30"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall30"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall31" type="StaticBody2D" parent="YSort"]
+position = Vector2(-992, 560)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall31"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall31"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall32" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1120, 624)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall32"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall32"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall33" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1248, 688)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall33"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall33"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall34" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1376, 752)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall34"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall34"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall35" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1504, 816)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall35"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall35"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall36" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1632, 880)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall36"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall36"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Wall37" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1760, 944)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Wall37"]
+texture = ExtResource("10_tex")
+centered = false
+offset = Vector2(-211.5, -203.28)
+scale = Vector2(0.3150, 0.3150)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Wall37"]
+polygon = PackedVector2Array(53.76, -37.12, 74.24, -26.88, -53.76, 37.12, -74.24, 26.88)
+
+[node name="Store" type="StaticBody2D" parent="YSort"]
+position = Vector2(960, 768)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Store"]
+texture = ExtResource("12_tex")
+centered = false
+offset = Vector2(-170.5, -301)
+scale = Vector2(1.0923, 1.0923)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Store"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Tindahan" type="StaticBody2D" parent="YSort"]
+position = Vector2(1152, 864)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tindahan"]
+texture = ExtResource("13_tex")
+centered = false
+offset = Vector2(-164, -285)
+scale = Vector2(1.1356, 1.1356)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tindahan"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Bakery" type="StaticBody2D" parent="YSort"]
+position = Vector2(1344, 960)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bakery"]
+texture = ExtResource("14_tex")
+centered = false
+offset = Vector2(-169.5, -293)
+scale = Vector2(1.0988, 1.0988)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bakery"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Karinderya" type="StaticBody2D" parent="YSort"]
+position = Vector2(1536, 1056)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Karinderya"]
+texture = ExtResource("15_tex")
+centered = false
+offset = Vector2(-195.5, -289)
+scale = Vector2(0.9526, 0.9526)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Karinderya"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="House" type="StaticBody2D" parent="YSort"]
+position = Vector2(704, 896)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House"]
+texture = ExtResource("16_tex")
+centered = false
+offset = Vector2(-196, -317)
+scale = Vector2(0.9502, 0.9502)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="House2" type="StaticBody2D" parent="YSort"]
+position = Vector2(896, 992)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House2"]
+texture = ExtResource("17_tex")
+centered = false
+offset = Vector2(-200, -368)
+scale = Vector2(0.9312, 0.9312)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House2"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Kainan" type="StaticBody2D" parent="YSort"]
+position = Vector2(1088, 1088)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Kainan"]
+texture = ExtResource("18_tex")
+centered = false
+offset = Vector2(-166.5, -318)
+scale = Vector2(1.1186, 1.1186)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Kainan"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="House3" type="StaticBody2D" parent="YSort"]
+position = Vector2(1280, 1184)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House3"]
+texture = ExtResource("19_tex")
+centered = false
+offset = Vector2(-209, -320)
+scale = Vector2(0.8911, 0.8911)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House3"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Tindahan2" type="StaticBody2D" parent="YSort"]
+position = Vector2(1664, 1120)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tindahan2"]
+texture = ExtResource("20_tex")
+centered = false
+offset = Vector2(-160.5, -284)
+scale = Vector2(0.9969, 0.9969)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tindahan2"]
+polygon = PackedVector2Array(64, -152.32, 176.64, -96, 0, -7.68, -112.64, -64)
+
+[node name="House4" type="StaticBody2D" parent="YSort"]
+position = Vector2(1472, 1216)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House4"]
+texture = ExtResource("21_tex")
+centered = false
+offset = Vector2(-114, -347)
+scale = Vector2(1.1228, 1.1228)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House4"]
+polygon = PackedVector2Array(0, -120.32, 112.64, -64, 0, -7.68, -112.64, -64)
+
+[node name="Baranggayhall" type="StaticBody2D" parent="YSort"]
+position = Vector2(-64, 1344)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Baranggayhall"]
+texture = ExtResource("22_tex")
+centered = false
+offset = Vector2(-237.5, -374)
+scale = Vector2(1.0456, 1.0456)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Baranggayhall"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="Chapel" type="StaticBody2D" parent="YSort"]
+position = Vector2(256, 1504)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Chapel"]
+texture = ExtResource("23_tex")
+centered = false
+offset = Vector2(-204.5, -376)
+scale = Vector2(1.2143, 1.2143)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Chapel"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="House5" type="StaticBody2D" parent="YSort"]
+position = Vector2(576, 1600)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House5"]
+texture = ExtResource("24_tex")
+centered = false
+offset = Vector2(-260, -464)
+scale = Vector2(0.7163, 0.7163)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House5"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Departmentstore" type="StaticBody2D" parent="YSort"]
+position = Vector2(-384, 1504)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Departmentstore"]
+texture = ExtResource("25_tex")
+centered = false
+offset = Vector2(-228.5, -413)
+scale = Vector2(1.0867, 1.0867)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Departmentstore"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="Grocerystore" type="StaticBody2D" parent="YSort"]
+position = Vector2(-64, 1664)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Grocerystore"]
+texture = ExtResource("26_tex")
+centered = false
+offset = Vector2(-229, -339)
+scale = Vector2(1.0844, 1.0844)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Grocerystore"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="Policestation" type="StaticBody2D" parent="YSort"]
+position = Vector2(256, 1824)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Policestation"]
+texture = ExtResource("27_tex")
+centered = false
+offset = Vector2(-230, -425)
+scale = Vector2(1.0797, 1.0797)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Policestation"]
+polygon = PackedVector2Array(0, -248.32, 240.64, -128, 0, -7.68, -240.64, -128)
+
+[node name="House6" type="StaticBody2D" parent="YSort"]
+position = Vector2(-704, 1600)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House6"]
+texture = ExtResource("28_tex")
+centered = false
+offset = Vector2(-198, -340)
+scale = Vector2(0.9406, 0.9406)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House6"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="House7" type="StaticBody2D" parent="YSort"]
+position = Vector2(-448, 1728)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House7"]
+texture = ExtResource("29_tex")
+centered = false
+offset = Vector2(-208.5, -321)
+scale = Vector2(0.8932, 0.8932)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House7"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="House8" type="StaticBody2D" parent="YSort"]
+position = Vector2(-192, 1856)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House8"]
+texture = ExtResource("30_tex")
+centered = false
+offset = Vector2(-176.5, -299)
+scale = Vector2(1.0552, 1.0552)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House8"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="House9" type="StaticBody2D" parent="YSort"]
+position = Vector2(0, 1952)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/House9"]
+texture = ExtResource("31_tex")
+centered = false
+offset = Vector2(-186.5, -306)
+scale = Vector2(0.9986, 0.9986)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/House9"]
+polygon = PackedVector2Array(0, -184.32, 176.64, -96, 0, -7.68, -176.64, -96)
+
+[node name="Gazebo" type="StaticBody2D" parent="YSort"]
+position = Vector2(-736, 816)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Gazebo"]
+texture = ExtResource("32_tex")
+centered = false
+offset = Vector2(-197, -388.97)
+scale = Vector2(0.5000, 0.5000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Gazebo"]
+polygon = PackedVector2Array(0, -26, 52, 0, 0, 26, -52, 0)
+
+[node name="Bench" type="StaticBody2D" parent="YSort"]
+position = Vector2(-768, 665.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bench"]
+texture = ExtResource("33_tex")
+centered = false
+offset = Vector2(-150.5, -263.12)
+scale = Vector2(0.2600, 0.2600)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bench"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Bench2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1075.2, 819.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bench2"]
+texture = ExtResource("33_tex")
+centered = false
+offset = Vector2(-150.5, -263.12)
+scale = Vector2(0.2600, 0.2600)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bench2"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Bench3" type="StaticBody2D" parent="YSort"]
+position = Vector2(-396.8, 851.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bench3"]
+texture = ExtResource("33_tex")
+centered = false
+offset = Vector2(-150.5, -263.12)
+scale = Vector2(0.2600, 0.2600)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bench3"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Bench4" type="StaticBody2D" parent="YSort"]
+position = Vector2(-640, 972.8)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bench4"]
+texture = ExtResource("33_tex")
+centered = false
+offset = Vector2(-150.5, -263.12)
+scale = Vector2(0.2600, 0.2600)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bench4"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Garden" type="StaticBody2D" parent="YSort"]
+position = Vector2(-934.4, 723.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Garden"]
+texture = ExtResource("34_tex")
+centered = false
+offset = Vector2(-177, -267)
+scale = Vector2(0.3000, 0.3000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Garden"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Garden2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-499.2, 915.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Garden2"]
+texture = ExtResource("34_tex")
+centered = false
+offset = Vector2(-177, -267)
+scale = Vector2(0.3000, 0.3000)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Garden2"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Flowers" type="StaticBody2D" parent="YSort"]
+position = Vector2(-576, 640)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Flowers"]
+texture = ExtResource("35_tex")
+centered = false
+offset = Vector2(-144, -261)
+scale = Vector2(0.2200, 0.2200)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Flowers"]
+polygon = PackedVector2Array(0, -5, 10, 0, 0, 5, -10, 0)
+
+[node name="Flowers2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-326.4, 764.8)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Flowers2"]
+texture = ExtResource("35_tex")
+centered = false
+offset = Vector2(-144, -261)
+scale = Vector2(0.2200, 0.2200)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Flowers2"]
+polygon = PackedVector2Array(0, -5, 10, 0, 0, 5, -10, 0)
+
+[node name="Flowers3" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1139.2, 921.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Flowers3"]
+texture = ExtResource("35_tex")
+centered = false
+offset = Vector2(-144, -261)
+scale = Vector2(0.2200, 0.2200)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Flowers3"]
+polygon = PackedVector2Array(0, -5, 10, 0, 0, 5, -10, 0)
+
+[node name="Trash" type="StaticBody2D" parent="YSort"]
+position = Vector2(-716.8, 576)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Trash"]
+texture = ExtResource("36_tex")
+centered = false
+offset = Vector2(-118.5, -297)
+scale = Vector2(0.2000, 0.2000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Trash"]
+polygon = PackedVector2Array(0, -4.5, 9, 0, 0, 4.5, -9, 0)
+
+[node name="Trash2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-390.4, 924.8)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Trash2"]
+texture = ExtResource("36_tex")
+centered = false
+offset = Vector2(-118.5, -297)
+scale = Vector2(0.2000, 0.2000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Trash2"]
+polygon = PackedVector2Array(0, -4.5, 9, 0, 0, 4.5, -9, 0)
+
+[node name="Tree" type="StaticBody2D" parent="YSort"]
+position = Vector2(-780.8, 544)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-204.8, 832)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree2"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree2"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree3" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1318.4, 812.8)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree3"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree3"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree4" type="StaticBody2D" parent="YSort"]
+position = Vector2(-51.2, 441.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree4"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree4"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree5" type="StaticBody2D" parent="YSort"]
+position = Vector2(262.4, 598.4)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree5"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree5"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree6" type="StaticBody2D" parent="YSort"]
+position = Vector2(-371.2, 281.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree6"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree6"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree7" type="StaticBody2D" parent="YSort"]
+position = Vector2(-787.2, 489.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree7"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree7"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree8" type="StaticBody2D" parent="YSort"]
+position = Vector2(-128, 793.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree8"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree8"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree9" type="StaticBody2D" parent="YSort"]
+position = Vector2(-435.2, 652.8)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree9"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree9"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Bananatree" type="StaticBody2D" parent="YSort"]
+position = Vector2(-281.6, 243.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bananatree"]
+texture = ExtResource("38_tex")
+centered = false
+offset = Vector2(-171, -416)
+scale = Vector2(0.3000, 0.3000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bananatree"]
+polygon = PackedVector2Array(0, -6, 12, 0, 0, 6, -12, 0)
+
+[node name="Bananatree2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1049.6, 627.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bananatree2"]
+texture = ExtResource("38_tex")
+centered = false
+offset = Vector2(-171, -416)
+scale = Vector2(0.3000, 0.3000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bananatree2"]
+polygon = PackedVector2Array(0, -6, 12, 0, 0, 6, -12, 0)
+
+[node name="Basket" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1260.8, 886.4)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Basket"]
+texture = ExtResource("39_tex")
+centered = false
+offset = Vector2(-104, -400.61)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Basket"]
+polygon = PackedVector2Array(0, -5, 10, 0, 0, 5, -10, 0)
+
+[node name="Basket2" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1683.2, 1097.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Basket2"]
+texture = ExtResource("39_tex")
+centered = false
+offset = Vector2(-104, -400.61)
+scale = Vector2(0.3400, 0.3400)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Basket2"]
+polygon = PackedVector2Array(0, -5, 10, 0, 0, 5, -10, 0)
+
+[node name="Bench5" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1203.2, 1100.8)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Bench5"]
+texture = ExtResource("33_tex")
+centered = false
+offset = Vector2(-150.5, -263.12)
+scale = Vector2(0.2600, 0.2600)
+flip_h = true
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Bench5"]
+polygon = PackedVector2Array(0, -11, 22, 0, 0, 11, -22, 0)
+
+[node name="Slide" type="StaticBody2D" parent="YSort"]
+position = Vector2(-243.2, 800)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Slide"]
+texture = ExtResource("40_tex")
+centered = false
+offset = Vector2(-199.5, -434)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Slide"]
+polygon = PackedVector2Array(0, -13, 26, 0, 0, 13, -26, 0)
+
+[node name="Swing" type="StaticBody2D" parent="YSort"]
+position = Vector2(-384, 742.4)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Swing"]
+texture = ExtResource("41_tex")
+centered = false
+offset = Vector2(-169, -349)
+scale = Vector2(0.3000, 0.3000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Swing"]
+polygon = PackedVector2Array(0, -15, 30, 0, 0, 15, -30, 0)
+
+[node name="Sidecart" type="StaticBody2D" parent="YSort"]
+position = Vector2(-706.4, 1221.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Sidecart"]
+texture = ExtResource("42_tex")
+centered = false
+offset = Vector2(-146.5, -350)
+scale = Vector2(0.2400, 0.2400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Sidecart"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Lamp" type="StaticBody2D" parent="YSort"]
+position = Vector2(554, 533)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp2" type="StaticBody2D" parent="YSort"]
+position = Vector2(298, 661)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp2"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp2"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp3" type="StaticBody2D" parent="YSort"]
+position = Vector2(42, 789)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp3"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp3"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp4" type="StaticBody2D" parent="YSort"]
+position = Vector2(-406, 1013)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp4"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp4"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp5" type="StaticBody2D" parent="YSort"]
+position = Vector2(-790, 1205)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp5"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp5"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp6" type="StaticBody2D" parent="YSort"]
+position = Vector2(-1046, 1333)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp6"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp6"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp7" type="StaticBody2D" parent="YSort"]
+position = Vector2(790, 651)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp7"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp7"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp8" type="StaticBody2D" parent="YSort"]
+position = Vector2(534, 779)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp8"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp8"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp9" type="StaticBody2D" parent="YSort"]
+position = Vector2(342, 875)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp9"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp9"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp10" type="StaticBody2D" parent="YSort"]
+position = Vector2(-234, 1163)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp10"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp10"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp11" type="StaticBody2D" parent="YSort"]
+position = Vector2(-554, 1323)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp11"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp11"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp12" type="StaticBody2D" parent="YSort"]
+position = Vector2(-810, 1451)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp12"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp12"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp13" type="StaticBody2D" parent="YSort"]
+position = Vector2(342, 981)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp13"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp13"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp14" type="StaticBody2D" parent="YSort"]
+position = Vector2(598, 1109)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp14"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp14"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp15" type="StaticBody2D" parent="YSort"]
+position = Vector2(854, 1237)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp15"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp15"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp16" type="StaticBody2D" parent="YSort"]
+position = Vector2(1110, 1365)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp16"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp16"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp17" type="StaticBody2D" parent="YSort"]
+position = Vector2(170, 1131)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp17"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp17"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp18" type="StaticBody2D" parent="YSort"]
+position = Vector2(490, 1291)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp18"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp18"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Lamp19" type="StaticBody2D" parent="YSort"]
+position = Vector2(810, 1451)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Lamp19"]
+texture = ExtResource("43_tex")
+centered = false
+offset = Vector2(-54, -329)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Lamp19"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Tree10" type="StaticBody2D" parent="YSort"]
+position = Vector2(780.8, 729.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree10"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree10"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree11" type="StaticBody2D" parent="YSort"]
+position = Vector2(1100.8, 889.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree11"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree11"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree12" type="StaticBody2D" parent="YSort"]
+position = Vector2(1356.8, 1017.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree12"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree12"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree13" type="StaticBody2D" parent="YSort"]
+position = Vector2(1644.8, 1161.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree13"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree13"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree14" type="StaticBody2D" parent="YSort"]
+position = Vector2(428.8, 905.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree14"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree14"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree15" type="StaticBody2D" parent="YSort"]
+position = Vector2(748.8, 1065.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree15"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree15"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree16" type="StaticBody2D" parent="YSort"]
+position = Vector2(1036.8, 1209.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree16"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree16"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree17" type="StaticBody2D" parent="YSort"]
+position = Vector2(1292.8, 1337.6)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree17"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree17"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree18" type="StaticBody2D" parent="YSort"]
+position = Vector2(-332.8, 1286.4)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree18"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree18"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree19" type="StaticBody2D" parent="YSort"]
+position = Vector2(-57.6, 1424)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree19"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree19"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree20" type="StaticBody2D" parent="YSort"]
+position = Vector2(236.8, 1571.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree20"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree20"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree21" type="StaticBody2D" parent="YSort"]
+position = Vector2(531.2, 1718.4)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree21"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree21"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree22" type="StaticBody2D" parent="YSort"]
+position = Vector2(-646.4, 1443.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree22"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree22"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Tree23" type="StaticBody2D" parent="YSort"]
+position = Vector2(-198.4, 1667.2)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Tree23"]
+texture = ExtResource("37_tex")
+centered = false
+offset = Vector2(-185.5, -418)
+scale = Vector2(0.3400, 0.3400)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Tree23"]
+polygon = PackedVector2Array(0, -7, 14, 0, 0, 7, -14, 0)
+
+[node name="Hydrant" type="StaticBody2D" parent="YSort"]
+position = Vector2(-76, 1082)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Hydrant"]
+texture = ExtResource("44_tex")
+centered = false
+offset = Vector2(-83.5, -245)
+scale = Vector2(0.2000, 0.2000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Hydrant"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Hydrant2" type="StaticBody2D" parent="YSort"]
+position = Vector2(229, 691)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Hydrant2"]
+texture = ExtResource("44_tex")
+centered = false
+offset = Vector2(-83.5, -245)
+scale = Vector2(0.2000, 0.2000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Hydrant2"]
+polygon = PackedVector2Array(0, -3.5, 7, 0, 0, 3.5, -7, 0)
+
+[node name="Trash3" type="StaticBody2D" parent="YSort"]
+position = Vector2(283, 909)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Trash3"]
+texture = ExtResource("36_tex")
+centered = false
+offset = Vector2(-118.5, -297)
+scale = Vector2(0.2000, 0.2000)
+
+[node name="Collision" type="CollisionPolygon2D" parent="YSort/Trash3"]
+polygon = PackedVector2Array(0, -4.5, 9, 0, 0, 4.5, -9, 0)
+
+[node name="VehJeep1" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("45_tex")
+centered = false
+offset = Vector2(-180.5, -324)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 0
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehCar1" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("46_tex")
+centered = false
+offset = Vector2(-174, -277)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 351.22
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehTricycle1" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("47_tex")
+centered = false
+offset = Vector2(-153, -316)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 702.43
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehEjeep1" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("48_tex")
+centered = false
+offset = Vector2(-173.5, -341)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 1053.65
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehCar3" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("49_tex")
+centered = false
+offset = Vector2(-184.5, -300)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 1404.87
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehAngkas" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("50_tex")
+centered = false
+offset = Vector2(-137, -277)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 1756.08
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehJeep3" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("51_tex")
+centered = false
+offset = Vector2(-183, -331)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 2107.3
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehVan1" type="Sprite2D" parent="YSort"]
+position = Vector2(960, 448)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("52_tex")
+centered = false
+offset = Vector2(-164.5, -305)
+script = ExtResource("2_scr")
+path = PackedVector2Array(960, 448, -1088, 1472)
+speed = 170.0
+phase = 2458.52
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehCar2" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("53_tex")
+centered = false
+offset = Vector2(-184.5, -266)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, -1024, 1504)
+speed = 170.0
+phase = 130
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehEjeep2" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("54_tex")
+centered = false
+offset = Vector2(-172.5, -333)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 48, 968, 37.5, 974, 30, 980, 25.5, 986, 24, 992, 25.5, 998, 30, 1004, 37.5, 1010, 48, 1016, 1024, 1504)
+speed = 170.0
+phase = 385.43
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehEbike1" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("55_tex")
+centered = false
+offset = Vector2(-161, -305)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 112, 936, 101.5, 942, 94, 948, 89.5, 954, 88, 960, 89.5, 966, 94, 972, 101.5, 978, 112, 984, 1088, 1472)
+speed = 170.0
+phase = 640.86
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehFamilyvan" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("56_tex")
+centered = false
+offset = Vector2(-178.5, -309)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, -1024, 1504)
+speed = 170.0
+phase = 896.29
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehTricycle2" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("57_tex")
+centered = false
+offset = Vector2(-148, -309)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 48, 968, 37.5, 974, 30, 980, 25.5, 986, 24, 992, 25.5, 998, 30, 1004, 37.5, 1010, 48, 1016, 1024, 1504)
+speed = 170.0
+phase = 1151.72
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehCar4" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("58_tex")
+centered = false
+offset = Vector2(-177, -324)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 112, 936, 101.5, 942, 94, 948, 89.5, 954, 88, 960, 89.5, 966, 94, 972, 101.5, 978, 112, 984, 1088, 1472)
+speed = 170.0
+phase = 1407.15
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehJeep2" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("59_tex")
+centered = false
+offset = Vector2(-171, -311)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, -1024, 1504)
+speed = 170.0
+phase = 1662.58
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehGrab" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("60_tex")
+centered = false
+offset = Vector2(-124.5, -242)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 48, 968, 37.5, 974, 30, 980, 25.5, 986, 24, 992, 25.5, 998, 30, 1004, 37.5, 1010, 48, 1016, 1024, 1504)
+speed = 170.0
+phase = 1918.01
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehEbike2" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("61_tex")
+centered = false
+offset = Vector2(-157.5, -309)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 112, 936, 101.5, 942, 94, 948, 89.5, 954, 88, 960, 89.5, 966, 94, 972, 101.5, 978, 112, 984, 1088, 1472)
+speed = 170.0
+phase = 2173.44
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehEjeep3" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("62_tex")
+centered = false
+offset = Vector2(-168, -332)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, 48, 968, 37.5, 974, 30, 980, 25.5, 986, 24, 992, 25.5, 998, 30, 1004, 37.5, 1010, 48, 1016, 1024, 1504)
+speed = 170.0
+phase = 2428.87
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="VehCar5" type="Sprite2D" parent="YSort"]
+position = Vector2(1024, 480)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("63_tex")
+centered = false
+offset = Vector2(-176.5, -260)
+script = ExtResource("2_scr")
+path = PackedVector2Array(1024, 480, -1024, 1504)
+speed = 170.0
+phase = 2684.3
+loop_length = 2809.73
+fade_distance = 190.0
+
+[node name="Femalestudent1" type="CharacterBody2D" parent="YSort"]
+position = Vector2(640, 512)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(640, 512, -1088, 1376)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Femalestudent1"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("64_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Femalestudent1"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Malestudent1" type="CharacterBody2D" parent="YSort"]
+position = Vector2(832, 608)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(832, 608, 256, 896)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Malestudent1"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("65_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Malestudent1"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Femalestudent2" type="CharacterBody2D" parent="YSort"]
+position = Vector2(-64, 1056)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(-64, 1056, -896, 1472)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Femalestudent2"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("64_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Femalestudent2"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Malestudent2" type="CharacterBody2D" parent="YSort"]
+position = Vector2(256, 960)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(256, 960, 1152, 1408)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Malestudent2"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("65_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Malestudent2"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Femalestudent3" type="CharacterBody2D" parent="YSort"]
+position = Vector2(128, 1088)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(128, 1088, 960, 1504)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Femalestudent3"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("64_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Femalestudent3"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Malestudent3" type="CharacterBody2D" parent="YSort"]
+position = Vector2(-1017.6, 867.2)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(-1017.6, 867.2, -640, 1056)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Malestudent3"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("65_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Malestudent3"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Femalestudent4" type="CharacterBody2D" parent="YSort"]
+position = Vector2(-300.8, 854.4)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(-300.8, 854.4, -768, 620.8, -1190.4, 832, -723.2, 1065.6)
+speed = 52.0
+loop = true
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Femalestudent4"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("64_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Femalestudent4"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Malestudent4" type="CharacterBody2D" parent="YSort"]
+position = Vector2(179.2, 627.2)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(179.2, 627.2, -396.8, 339.2)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Malestudent4"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("65_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Malestudent4"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Femalestudent5" type="CharacterBody2D" parent="YSort"]
+position = Vector2(-1324.8, 1142.4)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(-1324.8, 1142.4, -1068.8, 1270.4)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Femalestudent5"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("64_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Femalestudent5"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Malestudent5" type="CharacterBody2D" parent="YSort"]
+position = Vector2(-844.8, 588.8)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("3_scr")
+waypoints = PackedVector2Array(-844.8, 588.8, -1254.4, 793.6)
+speed = 52.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Malestudent5"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("65_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Malestudent5"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Player" type="CharacterBody2D" parent="YSort"]
+position = Vector2(-672, 1168)
+collision_layer = 4
+collision_mask = 3
+motion_mode = 1
+script = ExtResource("4_scr")
+speed = 230.0
+
+[node name="Sprite2D" type="Sprite2D" parent="YSort/Player"]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("65_tex")
+centered = false
+offset = Vector2(-40, -134)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSort/Player"]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_char")
+
+[node name="Camera2D" type="Camera2D" parent="YSort/Player"]
+position = Vector2(0, -40)
+zoom = Vector2(0.6, 0.6)
+limit_left = -2168
+limit_top = -150
+limit_right = 2168
+limit_bottom = 2198
+position_smoothing_enabled = true
+
+[node name="MapBounds" type="StaticBody2D" parent="."]
+collision_mask = 0
+
+[node name="Edge1" type="CollisionPolygon2D" parent="MapBounds"]
+polygon = PackedVector2Array(0, -32, 2048, 992, 2074.83, 938.33, 26.83, -85.67)
+
+[node name="Edge2" type="CollisionPolygon2D" parent="MapBounds"]
+polygon = PackedVector2Array(2048, 992, 0, 2016, 26.83, 2069.67, 2074.83, 1045.67)
+
+[node name="Edge3" type="CollisionPolygon2D" parent="MapBounds"]
+polygon = PackedVector2Array(0, 2016, -2048, 992, -2074.83, 1045.67, -26.83, 2069.67)
+
+[node name="Edge4" type="CollisionPolygon2D" parent="MapBounds"]
+polygon = PackedVector2Array(-2048, 992, 0, -32, -26.83, -85.67, -2074.83, 938.33)
